@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% block title %}Error {{ err.code }}{% endblock %}
+{% block body %}<div class="card"><h1>{{ err.code }} - {{ err.name }}</h1><p>{{ err.description }}</p><p><a href="/">Back to the dashboard</a></p></div>{% endblock %}

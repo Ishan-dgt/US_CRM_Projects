@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% import "_macros.html" as m %}{% block title %}Sign in{% endblock %}
+{% block body %}
+<div class="login card">
+  <h1>US CRM sign in</h1>
+  <form method="post">{{ m.csrf() }}
+    <input name="username" placeholder="Username" autocomplete="username" required autofocus>
+    <input name="password" type="password" placeholder="Password" autocomplete="current-password" required>
+    <button>Sign in</button>
+  </form>
+  <p class="muted">Authorized users only. All important actions are logged.</p>
+</div>
+{% endblock %}

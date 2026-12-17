@@ -1,0 +1,30 @@
+{% extends "base.html" %}{% import "_macros.html" as m %}{% block title %}{{ c.customer_id }}{% endblock %}
+{% block body %}
+<h1>{{ c.full_name }} <span class="muted">{{ c.customer_id }}</span></h1>
+{% if not c.anonymized %}<div class="toolbar">
+  <a class="btn" href="{{ url_for('tickets.new', customer_id=c.customer_id) }}">New ticket</a>
+  <a class="btn alt" href="{{ url_for('engagement.new_interaction', customer_id=c.customer_id) }}">Log interaction</a>
+  <a class="btn alt" href="{{ url_for('engagement.new_followup', customer_id=c.customer_id) }}">Schedule follow-up</a>
+  <a class="btn alt" href="{{ url_for('customers.form', cid=c.customer_id) }}">Edit profile</a>
+  {% if g.user.role != 'Associate' %}<a class="btn alt" href="{{ url_for('customers.privacy_export', cid=c.customer_id) }}">Data access export</a>{% endif %}
+</div>{% endif %}
+<div class="grid">
+  <div class="card"><h2>Profile</h2><dl class="dl">
+    <dt>Phone</dt><dd>{{ c.phone }}</dd><dt>Email</dt><dd>{{ c.email }}</dd>
+    <dt>Address</dt><dd>{{ c.street }}, {{ c.city }}, {{ c.state }} {{ c.zip_code }}</dd>
+    <dt>Account type</dt><dd>{{ c.account_type }}</dd><dt>Status</dt><dd>{{ m.badge(c.status) }}</dd>
+    <dt>Registered</dt><dd>{{ c.registration_date|usdt }}</dd>
+    <dt>Phone/SMS consent</dt><dd>{{ 'Yes' if c.phone_consent else 'No' }}{{ ' (Do not call)' if c.do_not_call }}</dd>
+  </dl>
+  {% if g.user.role == 'Admin' and not c.anonymized %}<details><summary>Privacy deletion request</summary>
+    <form method="post" action="{{ url_for('customers.anonymize', cid=c.customer_id) }}">{{ m.csrf() }}
+      <p class="muted">Permanent. Type {{ c.customer_id }} to confirm.</p>
+      <input name="confirm"> <button class="danger">Anonymize</button></form></details>{% endif %}
+  </div>
+  <div class="card"><h2>Interaction timeline</h2><ul class="timeline">
+    {% for at, kind, title, text, who, tid in events %}<li><strong>{{ title }}</strong><br>{{ text }}<br>
+      <small>{{ at|usdt }} CT · {{ who }}{% if tid %} · <a href="{{ url_for('tickets.detail', tid=tid) }}">{{ tid }}</a>{% endif %}</small></li>
+    {% else %}<li>No activity yet.</li>{% endfor %}
+  </ul></div>
+</div>
+{% endblock %}

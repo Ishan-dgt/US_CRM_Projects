@@ -1,0 +1,16 @@
+{% extends "base.html" %}{% import "_macros.html" as m %}{% block title %}New ticket{% endblock %}
+{% block body %}
+<h1>Register ticket or complaint</h1>
+<form method="post" class="card form">{{ m.csrf() }}
+  <label>Customer ID<input name="customer_id" value="{{ v.customer_id }}" placeholder="CUS-00001" required></label>
+  <label>Category<select name="category" required>{{ m.options(CATEGORIES, v.category, 'Select') }}</select></label>
+  <label class="wide">Subject<input name="subject" value="{{ v.subject }}" required maxlength="120"></label>
+  <label class="wide">Description<textarea name="description" required>{{ v.description }}</textarea></label>
+  <label>Priority<select name="priority">{{ m.options(PRIORITIES, v.priority, 'Automatic') }}</select><span id="suggest"></span></label>
+  {% if g.user.role != 'Associate' %}<label>Assign to<select name="assigned_to">{% for a in associates %}<option value="{{ a.associate_id }}" {{ 'selected' if (v.assigned_to or g.user.associate_id|string) == a.associate_id|string }}>{{ a.full_name }}</option>{% endfor %}</select></label>{% endif %}
+  <label class="check wide"><input type="checkbox" name="is_complaint" value="1" {{ 'checked' if v.is_complaint }}> This is a complaint</label>
+  <label>Complaint received by<select name="received_channel">{{ m.options(CHANNELS, v.received_channel) }}</select></label>
+  <label>Outcome the customer wants<input name="desired_outcome" value="{{ v.desired_outcome }}"></label>
+  <div class="wide"><button>Create ticket</button></div>
+</form>
+{% endblock %}

@@ -1,0 +1,21 @@
+{% extends "base.html" %}{% import "_macros.html" as m %}{% block title %}Customer{% endblock %}
+{% block body %}
+<h1>{{ 'Edit ' ~ cid if cid else 'New customer' }}</h1>
+<form method="post" class="card form">{{ m.csrf() }}
+  {% if warnings %}<div class="wide flash warn">Possible duplicate (same name and ZIP):
+    {% for w in warnings %}<a href="{{ url_for('customers.detail', cid=w.customer_id) }}">{{ w.customer_id }}</a> {% endfor %}
+    <label class="check"><input type="checkbox" name="confirm_duplicate" value="1"> This is a different person, save anyway</label></div>{% endif %}
+  <label>Full name<input name="full_name" value="{{ c.full_name }}" required></label>
+  <label>Email<input name="email" type="email" value="{{ c.email }}" required></label>
+  <label>US phone<input name="phone" value="{{ c.phone }}" placeholder="+1-512-555-0100" required></label>
+  <label>Street<input name="street" value="{{ c.street }}" required></label>
+  <label>City<input name="city" value="{{ c.city }}" required></label>
+  <label>State<select name="state" required>{{ m.options(STATES, c.state, 'Select') }}</select></label>
+  <label>ZIP code<input name="zip_code" value="{{ c.zip_code }}" required></label>
+  <label>Account type<select name="account_type">{{ m.options(ACCOUNT_TYPES, c.account_type) }}</select></label>
+  <label>Status<select name="status">{{ m.options(CUSTOMER_STATUSES, c.status) }}</select></label>
+  <label class="check"><input type="checkbox" name="phone_consent" value="1" {{ 'checked' if c.phone_consent }}> Consents to phone/SMS contact</label>
+  <label class="check"><input type="checkbox" name="do_not_call" value="1" {{ 'checked' if c.do_not_call }}> Do not call</label>
+  <div class="wide"><button>Save customer</button></div>
+</form>
+{% endblock %}

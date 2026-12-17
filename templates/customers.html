@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% import "_macros.html" as m %}{% block title %}Customers{% endblock %}
+{% block body %}
+<h1>Customers <span class="muted">({{ total }})</span></h1>
+<form class="toolbar">
+  <input name="q" value="{{ f.q }}" placeholder="ID, name, email, phone, ZIP">
+  <select name="state">{{ m.options(STATES, f.state, 'All states') }}</select>
+  <select name="account_type">{{ m.options(ACCOUNT_TYPES, f.account_type, 'All account types') }}</select>
+  <select name="status">{{ m.options(CUSTOMER_STATUSES, f.status, 'All statuses') }}</select>
+  <button>Search</button><a class="btn alt" href="{{ url_for('customers.form') }}">New customer</a>
+</form>
+<div class="card scroll"><table>
+  <tr><th>ID</th><th>Name</th><th>Phone</th><th>Email</th><th>City, State</th><th>Type</th><th>Status</th></tr>
+  {% for c in rows %}<tr><td><a href="{{ url_for('customers.detail', cid=c.customer_id) }}">{{ c.customer_id }}</a></td>
+    <td>{{ c.full_name }}</td><td>{{ c.phone }}</td><td>{{ c.email }}</td><td>{{ c.city }}, {{ c.state }}</td>
+    <td>{{ c.account_type }}</td><td>{{ m.badge(c.status) }}</td></tr>
+  {% else %}<tr><td colspan="7">No customers match.</td></tr>{% endfor %}
+</table></div>
+{{ m.pager('customers.index', f, page, pages) }}
+{% endblock %}

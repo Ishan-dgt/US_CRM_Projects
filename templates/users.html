@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% import "_macros.html" as m %}{% block title %}Users{% endblock %}
+{% block body %}
+<h1>Users and roles</h1>
+<div class="card scroll"><table><tr><th>Name</th><th>Username</th><th>Email</th><th>Role</th><th>Active</th><th></th></tr>
+{% for u in rows %}<tr><td>{{ u.full_name }}</td><td>{{ u.username }}</td><td>{{ u.email }}</td><td>{{ u.role }}</td><td>{{ 'Yes' if u.active else 'No' }}</td>
+<td><form method="post">{{ m.csrf() }}<button class="alt" name="toggle" value="{{ u.associate_id }}">{{ 'Deactivate' if u.active else 'Activate' }}</button></form></td></tr>{% endfor %}</table></div>
+<form method="post" class="card form">{{ m.csrf() }}<h2 class="wide">Add user</h2>
+  <label>Full name<input name="full_name" required></label><label>Username<input name="username" required></label>
+  <label>Email<input type="email" name="email" required></label><label>Password<input type="password" name="password" required></label>
+  <label>Role<select name="role">{{ m.options(['Associate','Supervisor','Admin'], '') }}</select></label><div class="wide"><button>Create user</button></div></form>
+{% endblock %}

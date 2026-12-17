@@ -1,0 +1,95 @@
+resolution_id,ticket_id,resolved_by,resolved_at,resolution_notes,reopened
+1,TKT-2026-000001,4,2026-06-20 16:32:19,Pushed the firmware update and monitored for 24 hours with no further drops.,0
+2,TKT-2026-000002,6,2026-06-23 17:53:28,Confirmed provisioning is complete and walked the customer through the new features.,0
+3,TKT-2026-000003,5,2026-06-23 03:44:36,Confirmed provisioning is complete and walked the customer through the new features.,0
+4,TKT-2026-000004,7,2026-07-01 09:33:22,Confirmed provisioning is complete and walked the customer through the new features.,0
+5,TKT-2026-000005,5,2026-07-02 00:10:40,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+6,TKT-2026-000006,7,2026-07-04 16:28:01,Processed the cancellation as requested and emailed the confirmation and end date.,0
+7,TKT-2026-000007,8,2026-07-05 14:24:49,Pushed the firmware update and monitored for 24 hours with no further drops.,0
+8,TKT-2026-000008,8,2026-07-08 16:45:39,Confirmed provisioning is complete and walked the customer through the new features.,0
+9,TKT-2026-000009,5,2026-07-11 23:23:01,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+10,TKT-2026-000010,4,2026-07-13 11:16:25,Processed the cancellation as requested and emailed the confirmation and end date.,0
+11,TKT-2026-000011,4,2026-07-19 07:51:36,Confirmed provisioning is complete and walked the customer through the new features.,0
+12,TKT-2026-000012,4,2026-07-17 12:53:13,Verified the duplicate and reversed the second charge; bank posting time explained.,0
+13,TKT-2026-000013,4,2026-07-28 23:37:09,Raised the refund to the original payment method and sent written confirmation.,0
+14,TKT-2026-000014,7,2026-08-02 07:46:21,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+15,TKT-2026-000015,4,2026-08-05 23:58:41,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+16,TKT-2026-000016,7,2026-08-09 09:29:23,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+17,TKT-2026-000017,6,2026-08-13 12:21:10,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+18,TKT-2026-000018,6,2026-08-16 19:00:23,"Verified identity, updated the sign-in email and confirmed a successful login.",0
+19,TKT-2026-000019,7,2026-08-18 18:46:45,Pushed the firmware update and monitored for 24 hours with no further drops.,0
+20,TKT-2026-000020,6,2026-08-19 03:09:26,Raised the refund to the original payment method and sent written confirmation.,0
+21,TKT-2026-000021,6,2026-08-18 17:00:42,Processed the cancellation as requested and emailed the confirmation and end date.,0
+22,TKT-2026-000022,7,2026-08-22 00:47:42,Raised the refund to the original payment method and sent written confirmation.,0
+23,TKT-2026-000023,7,2026-08-19 00:36:31,Restored the discount and applied a credit to the account; customer confirmed the new total.,0
+24,TKT-2026-000024,8,2026-08-22 02:40:39,Verified the duplicate and reversed the second charge; bank posting time explained.,0
+25,TKT-2026-000025,6,2026-08-25 14:58:47,Processed the cancellation as requested and emailed the confirmation and end date.,0
+26,TKT-2026-000026,7,2026-08-26 04:13:04,Confirmed provisioning is complete and walked the customer through the new features.,0
+27,TKT-2026-000027,7,2026-08-30 11:58:55,Pushed the firmware update and monitored for 24 hours with no further drops.,0
+28,TKT-2026-000028,6,2026-08-29 16:10:08,Restored the discount and applied a credit to the account; customer confirmed the new total.,0
+29,TKT-2026-000029,5,2026-08-29 14:30:25,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+30,TKT-2026-000030,4,2026-09-06 04:05:26,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+31,TKT-2026-000031,4,2026-09-10 15:32:42,"Assigned a single owner, reviewed the history and agreed the next steps with the customer.",0
+32,TKT-2026-000032,4,2026-09-10 01:29:03,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+33,TKT-2026-000033,8,2026-09-12 03:25:55,"Verified identity, updated the sign-in email and confirmed a successful login.",0
+34,TKT-2026-000034,4,2026-09-15 09:46:10,Pushed the firmware update and monitored for 24 hours with no further drops.,0
+35,TKT-2026-000035,8,2026-09-19 06:41:52,Restored the discount and applied a credit to the account; customer confirmed the new total.,0
+36,TKT-2026-000036,6,2026-09-20 21:02:08,Processed the cancellation as requested and emailed the confirmation and end date.,0
+37,TKT-2026-000037,8,2026-09-20 15:44:34,Verified the duplicate and reversed the second charge; bank posting time explained.,0
+38,TKT-2026-000038,4,2026-09-22 10:07:55,Raised the refund to the original payment method and sent written confirmation.,0
+39,TKT-2026-000039,4,2026-09-22 07:24:50,"Verified identity, updated the sign-in email and confirmed a successful login.",0
+40,TKT-2026-000040,7,2026-09-24 05:08:50,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+41,TKT-2026-000041,8,2026-09-28 15:25:04,"Assigned a single owner, reviewed the history and agreed the next steps with the customer.",0
+42,TKT-2026-000042,6,2026-09-26 21:43:31,Pushed the firmware update and monitored for 24 hours with no further drops.,0
+43,TKT-2026-000043,4,2026-09-28 21:51:19,"Verified identity, updated the sign-in email and confirmed a successful login.",0
+44,TKT-2026-000044,6,2026-10-03 00:16:23,Raised the refund to the original payment method and sent written confirmation.,0
+45,TKT-2026-000045,6,2026-10-02 22:54:12,Pushed the firmware update and monitored for 24 hours with no further drops.,0
+46,TKT-2026-000046,4,2026-10-03 17:16:45,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+47,TKT-2026-000047,4,2026-10-04 17:22:15,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+48,TKT-2026-000048,8,2026-10-05 22:54:38,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+49,TKT-2026-000049,8,2026-10-13 23:01:30,"Assigned a single owner, reviewed the history and agreed the next steps with the customer.",0
+50,TKT-2026-000050,6,2026-10-13 00:30:51,"Assigned a single owner, reviewed the history and agreed the next steps with the customer.",0
+51,TKT-2026-000051,6,2026-10-17 01:48:33,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+52,TKT-2026-000052,6,2026-10-18 08:50:41,Restored the discount and applied a credit to the account; customer confirmed the new total.,0
+53,TKT-2026-000053,8,2026-10-21 12:28:31,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+54,TKT-2026-000054,7,2026-10-22 01:42:07,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+55,TKT-2026-000055,8,2026-10-23 23:18:28,Raised the refund to the original payment method and sent written confirmation.,0
+56,TKT-2026-000056,7,2026-10-25 10:14:35,Processed the cancellation as requested and emailed the confirmation and end date.,0
+57,TKT-2026-000057,6,2026-10-24 03:10:31,Restored the discount and applied a credit to the account; customer confirmed the new total.,0
+58,TKT-2026-000058,4,2026-10-28 14:10:46,Verified the duplicate and reversed the second charge; bank posting time explained.,0
+59,TKT-2026-000059,5,2026-11-01 14:30:22,Verified the duplicate and reversed the second charge; bank posting time explained.,0
+60,TKT-2026-000060,6,2026-11-07 12:46:43,Verified the duplicate and reversed the second charge; bank posting time explained.,0
+61,TKT-2026-000061,6,2026-11-09 08:19:12,Processed the cancellation as requested and emailed the confirmation and end date.,0
+62,TKT-2026-000062,6,2026-11-09 14:18:02,"Verified identity, updated the sign-in email and confirmed a successful login.",0
+63,TKT-2026-000063,5,2026-11-10 04:11:40,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+64,TKT-2026-000064,7,2026-11-12 06:47:21,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+65,TKT-2026-000065,8,2026-11-12 14:51:00,Restored the discount and applied a credit to the account; customer confirmed the new total.,0
+66,TKT-2026-000066,6,2026-11-13 10:02:15,Restored the discount and applied a credit to the account; customer confirmed the new total.,0
+67,TKT-2026-000067,7,2026-11-17 21:39:58,Restored the discount and applied a credit to the account; customer confirmed the new total.,0
+68,TKT-2026-000068,6,2026-11-17 20:51:52,Raised the refund to the original payment method and sent written confirmation.,0
+69,TKT-2026-000069,4,2026-11-21 05:46:47,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+70,TKT-2026-000070,7,2026-11-24 08:48:00,Pushed the firmware update and monitored for 24 hours with no further drops.,0
+71,TKT-2026-000071,6,2026-11-25 09:26:09,Confirmed provisioning is complete and walked the customer through the new features.,0
+72,TKT-2026-000072,7,2026-11-24 17:52:19,Restored the discount and applied a credit to the account; customer confirmed the new total.,0
+73,TKT-2026-000073,7,2026-11-23 18:25:47,Restored the discount and applied a credit to the account; customer confirmed the new total.,0
+74,TKT-2026-000074,5,2026-11-30 10:10:06,Confirmed provisioning is complete and walked the customer through the new features.,0
+75,TKT-2026-000075,4,2026-11-25 11:18:20,Pushed the firmware update and monitored for 24 hours with no further drops.,0
+76,TKT-2026-000076,4,2026-11-25 22:00:00,"Confirmed the missed discount, credited $40.00 and reissued the invoice at $89.99.",0
+77,TKT-2026-000078,6,2026-11-27 14:57:20,"Verified identity, updated the sign-in email and confirmed a successful login.",0
+78,TKT-2026-000079,5,2026-12-01 12:00:00,Issued the $240.00 refund to the original card; posting takes 5-10 business days.,0
+79,TKT-2026-000080,5,2026-12-01 05:56:09,"Verified identity, updated the sign-in email and confirmed a successful login.",0
+80,TKT-2026-000081,6,2026-12-06 22:00:00,Shipped a new unit by expedited service and credited the $12.95 shipping fee.,0
+81,TKT-2026-000082,7,2026-12-08 07:00:00,"Verified identity with two factors, updated the email and confirmed a successful sign-in.",0
+82,TKT-2026-000083,7,2026-12-09 04:46:49,"Verified identity, updated the sign-in email and confirmed a successful login.",0
+83,TKT-2026-000085,5,2026-12-13 13:37:18,Confirmed provisioning is complete and walked the customer through the new features.,0
+84,TKT-2026-000086,7,2026-12-09 04:28:27,Confirmed provisioning is complete and walked the customer through the new features.,0
+85,TKT-2026-000087,7,2026-12-10 15:49:51,Verified the duplicate and reversed the second charge; bank posting time explained.,0
+86,TKT-2026-000088,6,2026-12-12 16:46:04,Pushed the firmware update and monitored for 24 hours with no further drops.,0
+87,TKT-2026-000089,8,2026-12-10 07:00:00,"Offered a lower tier once, respected the decline and cancelled effective at cycle end.",0
+88,TKT-2026-000090,7,2026-12-13 17:19:31,Raised the refund to the original payment method and sent written confirmation.,0
+89,TKT-2026-000091,4,2026-12-12 08:00:00,"Assigned a single owner, documented the history and fixed the original sync setting.",0
+90,TKT-2026-000092,4,2026-12-13 13:46:09,Processed the cancellation as requested and emailed the confirmation and end date.,0
+91,TKT-2026-000093,4,2026-12-15 06:41:13,"Confirmed with the carrier, shipped a replacement and credited the shipping fee.",0
+92,TKT-2026-000095,2,2026-12-13 15:00:00,"Rolled back the gateway firmware, restored service and sent the incident summary.",0
+93,TKT-2026-000096,5,2026-12-15 15:23:54,Verified the duplicate and reversed the second charge; bank posting time explained.,0
+94,TKT-2026-000098,5,2026-12-16 08:00:00,Provisioning completed; confirmed the new speed with the customer.,0

@@ -1,0 +1,76 @@
+followup_id,customer_id,ticket_id,associate_id,scheduled_at,method,purpose,status,completed_at,customer_response
+1,CUS-00001,TKT-2026-000076,4,2026-11-28 20:00:00,Phone,Confirm the $40.00 credit appears,Completed,2026-11-28 20:10:00,Customer sees the credit on the account.
+2,CUS-00002,TKT-2026-000079,5,2026-12-11 12:00:00,Email,Confirm the refund posted,Completed,2026-12-11 12:10:00,Customer confirmed the refund arrived.
+3,CUS-00003,TKT-2026-000081,6,2026-12-09 00:00:00,Phone,Confirm delivery of the replacement,Completed,2026-12-09 00:10:00,Router delivered and working.
+4,CUS-00004,TKT-2026-000082,7,2026-12-09 06:00:00,Email,Check that sign-in still works,Completed,2026-12-09 06:10:00,Customer confirmed access.
+5,CUS-00005,TKT-2026-000089,8,2026-12-13 06:00:00,Email,Confirm the confirmation was received,Completed,2026-12-13 06:10:00,"Received, thank you."
+6,CUS-00006,TKT-2026-000091,4,2026-12-13 08:00:00,Phone,Courtesy call after service recovery,Completed,2026-12-13 08:10:00,Customer accepts the apology and will monitor.
+7,CUS-00008,TKT-2026-000095,2,2026-12-14 15:00:00,Email,Send written incident summary,Completed,2026-12-14 15:10:00,Summary received and accepted.
+8,CUS-00008,TKT-2026-000095,2,2026-12-17 11:00:00,Phone,Confirm the service has stayed stable,Pending,,
+9,CUS-00007,TKT-2026-000098,5,2026-12-17 10:00:00,Phone,Check the upgraded speed is holding,Pending,,
+10,CUS-00030,TKT-2026-000084,8,2026-12-16 16:00:00,Email,Share progress update on the open ticket,Pending,,
+11,CUS-00073,TKT-2026-000077,4,2026-12-17 15:30:00,Phone,Share progress update on the open ticket,Pending,,
+12,CUS-00030,TKT-2026-000084,8,2026-12-18 14:45:00,Email,Share progress update on the open ticket,Pending,,
+13,CUS-00073,TKT-2026-000077,4,2026-12-19 11:30:00,Phone,Share progress update on the open ticket,Pending,,
+14,CUS-00073,TKT-2026-000077,4,2026-12-20 12:45:00,Email,Share progress update on the open ticket,Pending,,
+15,CUS-00038,TKT-2026-000097,6,2026-12-17 12:00:00,Phone,Share progress update on the open ticket,Pending,,
+16,CUS-00055,TKT-2026-000100,4,2026-12-17 14:00:00,Phone,Share progress update on the open ticket,Pending,,
+17,CUS-00038,TKT-2026-000097,6,2026-12-18 13:15:00,Email,Share progress update on the open ticket,Pending,,
+18,CUS-00034,TKT-2026-000094,8,2026-12-19 13:45:00,Email,Share progress update on the open ticket,Pending,,
+19,CUS-00034,TKT-2026-000094,8,2026-12-20 15:30:00,Phone,Share progress update on the open ticket,Pending,,
+20,CUS-00073,TKT-2026-000077,4,2026-12-16 12:15:00,Phone,Share progress update on the open ticket,Pending,,
+21,CUS-00030,TKT-2026-000084,8,2026-12-17 12:15:00,Email,Share progress update on the open ticket,Pending,,
+22,CUS-00038,TKT-2026-000097,6,2026-12-15 16:45:00,Phone,Promised callback with an update,Pending,,
+23,CUS-00073,TKT-2026-000077,4,2026-12-14 14:15:00,Phone,Promised callback with an update,Pending,,
+24,CUS-00038,TKT-2026-000097,6,2026-12-13 15:45:00,Phone,Promised callback with an update,Pending,,
+25,CUS-00034,TKT-2026-000094,8,2026-12-12 09:00:00,Phone,Promised callback with an update,Pending,,
+26,CUS-00030,TKT-2026-000084,8,2026-12-11 15:00:00,Phone,Promised callback with an update,Pending,,
+27,CUS-00029,TKT-2026-000028,6,2026-08-31 15:00:00,Phone,Confirm the fix is still working,Cancelled,2026-08-31 15:12:00,Customer asked not to be contacted again about this.
+28,CUS-00016,TKT-2026-000042,6,2026-09-28 14:45:00,Email,Confirm the fix is still working,Cancelled,2026-09-28 14:57:00,Customer asked not to be contacted again about this.
+29,CUS-00068,TKT-2026-000019,7,2026-08-20 11:45:00,Email,Confirm the fix is still working,Cancelled,2026-08-20 11:57:00,Customer asked not to be contacted again about this.
+30,CUS-00066,TKT-2026-000012,4,2026-07-19 10:30:00,Phone,Confirm the fix is still working,Completed,2026-07-19 10:42:00,Customer confirmed everything is working.
+31,CUS-00040,TKT-2026-000032,4,2026-09-12 12:30:00,Email,Confirm the fix is still working,Completed,2026-09-12 12:42:00,Customer confirmed everything is working.
+32,CUS-00055,TKT-2026-000046,4,2026-10-05 08:15:00,Email,Confirm the fix is still working,Completed,2026-10-05 08:27:00,Customer is satisfied; no further action.
+33,CUS-00014,TKT-2026-000051,6,2026-10-19 15:45:00,Phone,Confirm the fix is still working,Completed,2026-10-19 15:57:00,Customer confirmed everything is working.
+34,CUS-00054,TKT-2026-000066,6,2026-11-15 12:45:00,Phone,Confirm the fix is still working,Completed,2026-11-15 12:57:00,Customer is satisfied; no further action.
+35,CUS-00065,TKT-2026-000007,8,2026-07-07 13:15:00,Phone,Confirm the fix is still working,Completed,2026-07-07 13:27:00,Customer is satisfied; no further action.
+36,CUS-00055,TKT-2026-000039,4,2026-09-24 13:45:00,Email,Confirm the fix is still working,Completed,2026-09-24 13:57:00,Customer is satisfied; no further action.
+37,CUS-00052,TKT-2026-000034,4,2026-09-17 13:45:00,Email,Confirm the fix is still working,Completed,2026-09-17 13:57:00,Customer confirmed everything is working.
+38,CUS-00067,TKT-2026-000023,7,2026-08-21 09:30:00,Phone,Confirm the fix is still working,Completed,2026-08-21 09:42:00,Customer confirmed everything is working.
+39,CUS-00063,TKT-2026-000004,7,2026-07-03 15:00:00,Email,Confirm the fix is still working,Completed,2026-07-03 15:12:00,Left a voicemail and emailed a summary; no reply needed.
+40,CUS-00085,TKT-2026-000052,6,2026-10-20 13:15:00,Phone,Confirm the fix is still working,Completed,2026-10-20 13:27:00,Customer confirmed everything is working.
+41,CUS-00011,TKT-2026-000058,4,2026-10-30 11:15:00,Email,Confirm the fix is still working,Completed,2026-10-30 11:27:00,Left a voicemail and emailed a summary; no reply needed.
+42,CUS-00095,TKT-2026-000078,6,2026-11-29 08:15:00,Email,Confirm the fix is still working,Completed,2026-11-29 08:27:00,Customer is satisfied; no further action.
+43,CUS-00038,TKT-2026-000013,4,2026-07-30 13:15:00,Phone,Confirm the fix is still working,Completed,2026-07-30 13:27:00,Left a voicemail and emailed a summary; no reply needed.
+44,CUS-00065,TKT-2026-000030,4,2026-09-08 15:30:00,Phone,Confirm the fix is still working,Completed,2026-09-08 15:42:00,Left a voicemail and emailed a summary; no reply needed.
+45,CUS-00095,TKT-2026-000072,7,2026-11-26 13:15:00,Email,Confirm the fix is still working,Completed,2026-11-26 13:27:00,Customer is satisfied; no further action.
+46,CUS-00031,TKT-2026-000067,7,2026-11-19 13:15:00,Email,Confirm the fix is still working,Completed,2026-11-19 13:27:00,Customer confirmed everything is working.
+47,CUS-00067,TKT-2026-000074,5,2026-12-02 10:00:00,Phone,Confirm the fix is still working,Completed,2026-12-02 10:12:00,Left a voicemail and emailed a summary; no reply needed.
+48,CUS-00052,TKT-2026-000009,5,2026-07-13 11:00:00,Email,Confirm the fix is still working,Completed,2026-07-13 11:12:00,Customer confirmed everything is working.
+49,CUS-00050,TKT-2026-000008,8,2026-07-10 13:15:00,Phone,Confirm the fix is still working,Completed,2026-07-10 13:27:00,Customer is satisfied; no further action.
+50,CUS-00068,TKT-2026-000001,4,2026-06-22 13:30:00,Phone,Confirm the fix is still working,Completed,2026-06-22 13:42:00,Customer confirmed everything is working.
+51,CUS-00053,TKT-2026-000068,6,2026-11-19 13:15:00,Phone,Confirm the fix is still working,Completed,2026-11-19 13:27:00,Left a voicemail and emailed a summary; no reply needed.
+52,CUS-00091,TKT-2026-000054,7,2026-10-24 13:00:00,Email,Confirm the fix is still working,Completed,2026-10-24 13:12:00,Left a voicemail and emailed a summary; no reply needed.
+53,CUS-00041,TKT-2026-000050,6,2026-10-15 16:00:00,Email,Confirm the fix is still working,Completed,2026-10-15 16:12:00,Customer is satisfied; no further action.
+54,CUS-00018,TKT-2026-000015,4,2026-08-07 16:15:00,Phone,Confirm the fix is still working,Completed,2026-08-07 16:27:00,Left a voicemail and emailed a summary; no reply needed.
+55,CUS-00044,TKT-2026-000059,5,2026-11-03 15:45:00,Email,Confirm the fix is still working,Completed,2026-11-03 15:57:00,Customer confirmed everything is working.
+56,CUS-00057,TKT-2026-000064,7,2026-11-14 14:15:00,Email,Confirm the fix is still working,Completed,2026-11-14 14:27:00,Customer is satisfied; no further action.
+57,CUS-00037,TKT-2026-000026,7,2026-08-28 12:30:00,Phone,Confirm the fix is still working,Completed,2026-08-28 12:42:00,Customer confirmed everything is working.
+58,CUS-00027,TKT-2026-000024,8,2026-08-24 08:45:00,Phone,Confirm the fix is still working,Completed,2026-08-24 08:57:00,Customer confirmed everything is working.
+59,CUS-00061,TKT-2026-000044,6,2026-10-05 14:15:00,Phone,Confirm the fix is still working,Completed,2026-10-05 14:27:00,Customer is satisfied; no further action.
+60,CUS-00079,TKT-2026-000041,8,2026-09-30 13:30:00,Email,Confirm the fix is still working,Completed,2026-09-30 13:42:00,Customer confirmed everything is working.
+61,CUS-00052,TKT-2026-000086,7,2026-12-11 13:30:00,Phone,Confirm the fix is still working,Completed,2026-12-11 13:42:00,Left a voicemail and emailed a summary; no reply needed.
+62,CUS-00078,TKT-2026-000006,7,2026-07-06 10:30:00,Email,Confirm the fix is still working,Completed,2026-07-06 10:42:00,Customer confirmed everything is working.
+63,CUS-00100,TKT-2026-000038,4,2026-09-24 13:15:00,Phone,Confirm the fix is still working,Completed,2026-09-24 13:27:00,Left a voicemail and emailed a summary; no reply needed.
+64,CUS-00049,TKT-2026-000048,8,2026-10-07 12:30:00,Email,Confirm the fix is still working,Completed,2026-10-07 12:42:00,Customer confirmed everything is working.
+65,CUS-00072,TKT-2026-000017,6,2026-08-15 09:00:00,Email,Confirm the fix is still working,Completed,2026-08-15 09:12:00,Customer is satisfied; no further action.
+66,CUS-00014,TKT-2026-000005,5,2026-07-04 15:15:00,Email,Confirm the fix is still working,Completed,2026-07-04 15:27:00,Customer is satisfied; no further action.
+67,CUS-00044,TKT-2026-000002,6,2026-06-25 15:30:00,Email,Confirm the fix is still working,Completed,2026-06-25 15:42:00,Customer confirmed everything is working.
+68,CUS-00065,TKT-2026-000047,4,2026-10-06 17:15:00,Phone,Confirm the fix is still working,Completed,2026-10-06 17:27:00,Customer is satisfied; no further action.
+69,CUS-00055,TKT-2026-000060,6,2026-11-09 09:00:00,Email,Confirm the fix is still working,Completed,2026-11-09 09:12:00,Customer confirmed everything is working.
+70,CUS-00067,TKT-2026-000029,5,2026-08-31 14:30:00,Phone,Confirm the fix is still working,Completed,2026-08-31 14:42:00,Customer confirmed everything is working.
+71,CUS-00031,TKT-2026-000061,6,2026-11-11 14:15:00,Email,Confirm the fix is still working,Completed,2026-11-11 14:27:00,Customer confirmed everything is working.
+72,CUS-00067,TKT-2026-000045,6,2026-10-04 10:00:00,Email,Confirm the fix is still working,Completed,2026-10-04 10:12:00,Left a voicemail and emailed a summary; no reply needed.
+73,CUS-00019,TKT-2026-000022,7,2026-08-24 18:00:00,Email,Confirm the fix is still working,Completed,2026-08-24 18:12:00,Left a voicemail and emailed a summary; no reply needed.
+74,CUS-00060,TKT-2026-000073,7,2026-11-25 13:45:00,Phone,Confirm the fix is still working,Completed,2026-11-25 13:57:00,Customer confirmed everything is working.
+75,CUS-00039,TKT-2026-000003,5,2026-06-25 11:30:00,Phone,Confirm the fix is still working,Completed,2026-06-25 11:42:00,Customer confirmed everything is working.

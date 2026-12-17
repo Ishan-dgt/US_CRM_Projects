@@ -1,0 +1,13 @@
+{% extends "base.html" %}{% import "_macros.html" as m %}{% block title %}Schedule follow-up{% endblock %}
+{% block body %}
+<h1>Schedule follow-up or callback</h1>
+<form method="post" class="card form">{{ m.csrf() }}
+  <label>Customer ID<input name="customer_id" value="{{ v.customer_id }}" required></label>
+  <label>Ticket ID (optional)<input name="ticket_id" value="{{ v.ticket_id }}"></label>
+  <label>Date and time (US Central)<input type="datetime-local" name="scheduled_at" value="{{ v.scheduled_at }}" required></label>
+  <label>Method<select name="method">{{ m.options(['Phone','Email','SMS'], v.method) }}</select></label>
+  <label class="wide">Purpose<input name="purpose" value="{{ v.purpose }}" required></label>
+  <p class="wide muted">Policy: phone and SMS need consent and must fall between 8 AM and 9 PM in the customer's local time.</p>
+  <div class="wide"><button>Schedule</button></div>
+</form>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends "base.html" %}{% import "_macros.html" as m %}{% block title %}Tickets{% endblock %}
+{% block body %}
+<h1>Support tickets <span class="muted">({{ total }})</span></h1>
+<form class="toolbar">
+  <input name="q" value="{{ f.q }}" placeholder="Ticket ID, customer name or ID">
+  <select name="status">{{ m.options(['Unresolved'] + STATUSES, f.status, 'All statuses') }}</select>
+  <select name="priority">{{ m.options(PRIORITIES, f.priority, 'All priorities') }}</select>
+  <select name="category">{{ m.options(CATEGORIES, f.category, 'All categories') }}</select>
+  <select name="sla">{{ m.options(['On Track','At Risk','Breached','Met'], f.sla, 'Any SLA state') }}</select>
+  <select name="kind"><option value="">All tickets</option><option value="complaint" {{ 'selected' if f.kind=='complaint' }}>Complaints only</option><option value="escalated" {{ 'selected' if f.kind=='escalated' }}>Escalation tracker</option></select>
+  <select name="assigned"><option value="">All associates</option>{% for a in associates %}<option value="{{ a.associate_id }}" {{ 'selected' if f.assigned == a.associate_id|string }}>{{ a.full_name }}</option>{% endfor %}</select>
+  <button>Filter</button><a class="btn alt" href="{{ url_for('tickets.new') }}">New ticket</a>
+</form>
+<div class="card scroll"><table>
+  <tr><th>Ticket</th><th>Customer</th><th>Subject</th><th>Priority</th><th>Status</th><th>SLA</th><th>Due (CT)</th><th>Owner</th></tr>
+  {% for t, s in rows %}<tr><td><a href="{{ url_for('tickets.detail', tid=t.ticket_id) }}">{{ t.ticket_id }}</a>{% if t.complaint_id %}<br><small class="muted">Complaint</small>{% endif %}</td>
+    <td>{{ t.customer_name }} ({{ t.state }})</td><td>{{ t.subject }}</td><td>{{ m.badge(t.priority) }}</td>
+    <td>{{ m.badge(t.status) }}</td><td>{{ m.badge(s.label) }}</td><td>{{ t.resolution_due|usdt }}</td><td>{{ t.associate_name }}</td></tr>
+  {% else %}<tr><td colspan="8">No tickets match.</td></tr>{% endfor %}
+</table></div>
+{{ m.pager('tickets.index', f, page, pages) }}
+{% endblock %}

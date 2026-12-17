@@ -1,0 +1,201 @@
+interaction_id,customer_id,ticket_id,associate_id,occurred_at,channel,direction,inquiry_type,summary,next_action
+1,CUS-00001,TKT-2026-000076,4,2026-11-24 20:00:00,Phone,Inbound,Complaint Inquiry,Customer: 'My bill is $129.99 but I was promised $89.99.' Associate: 'I am sorry for the surprise. I will compare your invoice with your plan agreement and register this as a billing complaint.' Identity verified.,Check plan agreement
+2,CUS-00001,TKT-2026-000076,4,2026-11-24 20:06:00,Email,Outbound,Complaint Inquiry,"Sent ticket number, the amount under review and a 72-hour target.",Billing review
+3,CUS-00001,TKT-2026-000076,4,2026-11-25 22:00:00,Phone,Outbound,Complaint Inquiry,"Associate: 'The discount was missed at renewal. I applied a $40.00 credit and sent a corrected invoice.' Customer: 'Great, thank you for fixing it quickly.'",Check next invoice
+4,CUS-00002,TKT-2026-000079,5,2026-11-29 10:00:00,Email,Inbound,Complaint Inquiry,Customer: 'I cancelled two weeks ago and still have not received my $240.00.',Verify cancellation date
+5,CUS-00002,TKT-2026-000079,5,2026-11-29 13:00:00,Email,Outbound,Complaint Inquiry,Associate: 'I have confirmed your cancellation and opened a refund request. You will hear from us within three days.',Submit refund
+6,CUS-00002,TKT-2026-000079,5,2026-12-01 12:00:00,Email,Outbound,Complaint Inquiry,Confirmed the $240.00 refund with transaction date and the 5-10 business day bank posting window.,Follow up after posting window
+7,CUS-00003,TKT-2026-000081,6,2026-12-04 00:00:00,Live Chat,Inbound,Complaint Inquiry,Customer: 'My router was supposed to arrive last week.' Associate: 'I am checking tracking now. It has been stuck at the carrier hub.',Open carrier trace
+8,CUS-00003,TKT-2026-000081,6,2026-12-04 00:03:00,Live Chat,Outbound,Complaint Inquiry,Gave the ticket number and promised an update by phone.,Call with carrier result
+9,CUS-00003,TKT-2026-000081,6,2026-12-06 00:00:00,Phone,Outbound,Complaint Inquiry,Carrier could not locate the parcel. Offered an expedited replacement and a shipping credit; customer accepted.,Ship replacement
+10,CUS-00004,TKT-2026-000082,7,2026-12-08 04:00:00,Phone,Inbound,Account Question,Customer: 'I am locked out and need my account for payroll today.' Associate: 'I can help. First I need to verify your identity; I will never ask for your password.',Verify identity
+11,CUS-00004,TKT-2026-000082,7,2026-12-08 04:12:00,Phone,Outbound,Account Question,"Called back on the number on file, completed verification and updated the sign-in email.",Send reset link
+12,CUS-00004,TKT-2026-000082,7,2026-12-08 07:00:00,Email,Outbound,Account Question,Sent reset link and security tips; customer signed in successfully.,
+13,CUS-00005,TKT-2026-000089,8,2026-12-10 06:00:00,Live Chat,Inbound,Service Request,"Customer: 'Please cancel my premium plan.' Associate: 'I can do that. Would a $19 basic plan help, or should I proceed?' Customer: 'Please cancel.'",Process cancellation
+14,CUS-00005,TKT-2026-000089,8,2026-12-10 06:03:00,Live Chat,Outbound,Service Request,Cancelled at cycle end; confirmed no further charges.,
+15,CUS-00005,TKT-2026-000089,8,2026-12-10 07:00:00,Email,Outbound,Service Request,Emailed written confirmation with the service end date.,
+16,CUS-00006,TKT-2026-000091,4,2026-12-11 12:00:00,Phone,Inbound,Complaint Inquiry,Customer: 'This is the third time I am explaining this.' Associate: 'You should not have to. I have your history open and I will own this case to the end.',Review all earlier contacts
+17,CUS-00006,TKT-2026-000091,4,2026-12-11 13:00:00,Email,Outbound,Complaint Inquiry,"Sent a written summary of the problem, the owner's name and the plan.",Fix sync setting
+18,CUS-00006,TKT-2026-000091,4,2026-12-12 08:00:00,Phone,Outbound,Complaint Inquiry,Walked through the fix; customer tested it during the call.,Supervisor courtesy call
+19,CUS-00008,TKT-2026-000095,2,2026-12-13 09:00:00,Phone,Inbound,Complaint Inquiry,Customer: 'Our whole office is down. I want a supervisor.' Associate: 'I am escalating this as Critical now and a supervisor will join within 15 minutes.',Escalate to supervisor
+20,CUS-00008,TKT-2026-000095,2,2026-12-13 09:15:00,Phone,Outbound,Complaint Inquiry,"Supervisor took ownership, opened an engineering bridge and agreed 30-minute updates.",Engineering rollback
+21,CUS-00008,TKT-2026-000095,2,2026-12-13 15:00:00,Phone,Outbound,Complaint Inquiry,Service restored and verified with the office manager.,Send incident summary
+22,CUS-00007,TKT-2026-000098,5,2026-12-15 06:00:00,Email,Inbound,Service Request,Customer asked when the ordered upgrade will be active.,Ask provisioning
+23,CUS-00007,TKT-2026-000098,5,2026-12-15 08:00:00,Email,Outbound,Service Request,Associate: 'Your upgrade is scheduled. I will confirm the activation time by phone.',Call with date
+24,CUS-00007,TKT-2026-000098,5,2026-12-16 08:00:00,Phone,Outbound,Service Request,Associate: 'The upgrade is live. Could you run a speed test with me?' Customer confirmed the new speed.,Check again in two days
+25,CUS-00068,TKT-2026-000001,4,2026-06-18 05:00:55,Live Chat,Inbound,Complaint Inquiry,Customer reported: Connection drops several times a day.,Investigate and respond within SLA
+26,CUS-00044,TKT-2026-000002,6,2026-06-19 16:06:39,Phone,Inbound,Service Request,Customer reported: Customer asks when the requested upgrade will become active.,Investigate and respond within SLA
+27,CUS-00039,TKT-2026-000003,5,2026-06-20 19:41:02,Phone,Inbound,Service Request,Customer reported: Customer asks when the requested upgrade will become active.,Investigate and respond within SLA
+28,CUS-00063,TKT-2026-000004,7,2026-06-23 00:01:49,Email,Inbound,Service Request,Customer reported: Customer asks when the requested upgrade will become active.,Investigate and respond within SLA
+29,CUS-00014,TKT-2026-000005,5,2026-07-01 05:23:00,Email,Inbound,Service Request,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+30,CUS-00078,TKT-2026-000006,7,2026-07-03 21:03:17,Live Chat,Inbound,Service Request,Customer reported: Customer wants to cancel the subscription at the end of the billing cycle.,Investigate and respond within SLA
+31,CUS-00065,TKT-2026-000007,8,2026-07-05 00:51:48,Phone,Inbound,Complaint Inquiry,Customer reported: Connection drops several times a day.,Investigate and respond within SLA
+32,CUS-00050,TKT-2026-000008,8,2026-07-07 19:23:46,Email,Inbound,Service Request,Customer reported: Customer asks when the requested upgrade will become active.,Investigate and respond within SLA
+33,CUS-00052,TKT-2026-000009,5,2026-07-10 03:42:49,Phone,Inbound,Service Request,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+34,CUS-00091,TKT-2026-000010,4,2026-07-11 03:10:35,Email,Inbound,Service Request,Customer reported: Customer wants to cancel the subscription at the end of the billing cycle.,Investigate and respond within SLA
+35,CUS-00021,TKT-2026-000011,4,2026-07-13 03:01:54,Phone,Inbound,Service Request,Customer reported: Customer asks when the requested upgrade will become active.,Investigate and respond within SLA
+36,CUS-00066,TKT-2026-000012,4,2026-07-16 19:10:17,Phone,Inbound,Complaint Inquiry,Customer reported: Two identical charges appear on the card statement.,Investigate and respond within SLA
+37,CUS-00038,TKT-2026-000013,4,2026-07-24 07:02:47,Live Chat,Inbound,Service Request,Customer reported: Service was cancelled but the prepaid amount was not returned.,Investigate and respond within SLA
+38,CUS-00065,TKT-2026-000014,7,2026-07-31 18:36:37,Phone,Inbound,Complaint Inquiry,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+39,CUS-00018,TKT-2026-000015,4,2026-08-04 14:14:26,Live Chat,Inbound,Service Request,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+40,CUS-00082,TKT-2026-000016,7,2026-08-07 01:42:48,Live Chat,Inbound,Complaint Inquiry,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+41,CUS-00072,TKT-2026-000017,6,2026-08-12 00:13:27,Live Chat,Inbound,Service Request,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+42,CUS-00021,TKT-2026-000018,6,2026-08-15 08:27:34,Live Chat,Inbound,Account Question,Customer reported: Password reset email is not arriving and the customer is locked out.,Investigate and respond within SLA
+43,CUS-00068,TKT-2026-000019,7,2026-08-17 13:28:39,Phone,Inbound,Service Request,Customer reported: Connection drops several times a day.,Investigate and respond within SLA
+44,CUS-00080,TKT-2026-000020,6,2026-08-17 20:06:30,Phone,Inbound,Service Request,Customer reported: Service was cancelled but the prepaid amount was not returned.,Investigate and respond within SLA
+45,CUS-00025,TKT-2026-000021,6,2026-08-18 02:54:29,Email,Inbound,Service Request,Customer reported: Customer wants to cancel the subscription at the end of the billing cycle.,Investigate and respond within SLA
+46,CUS-00019,TKT-2026-000022,7,2026-08-18 13:29:06,Email,Inbound,Service Request,Customer reported: Service was cancelled but the prepaid amount was not returned.,Investigate and respond within SLA
+47,CUS-00067,TKT-2026-000023,7,2026-08-18 20:57:31,Email,Inbound,Account Question,Customer reported: Invoice total is higher than the agreed plan price.,Investigate and respond within SLA
+48,CUS-00027,TKT-2026-000024,8,2026-08-21 21:36:05,Phone,Inbound,Complaint Inquiry,Customer reported: Two identical charges appear on the card statement.,Investigate and respond within SLA
+49,CUS-00062,TKT-2026-000025,6,2026-08-23 09:48:18,Phone,Inbound,Complaint Inquiry,Customer reported: Customer wants to cancel the subscription at the end of the billing cycle.,Investigate and respond within SLA
+50,CUS-00037,TKT-2026-000026,7,2026-08-24 13:37:09,Email,Inbound,Service Request,Customer reported: Customer asks when the requested upgrade will become active.,Investigate and respond within SLA
+51,CUS-00098,TKT-2026-000027,7,2026-08-28 08:05:31,Live Chat,Inbound,Complaint Inquiry,Customer reported: Connection drops several times a day.,Investigate and respond within SLA
+52,CUS-00029,TKT-2026-000028,6,2026-08-28 12:05:29,Phone,Inbound,Complaint Inquiry,Customer reported: Invoice total is higher than the agreed plan price.,Investigate and respond within SLA
+53,CUS-00067,TKT-2026-000029,5,2026-08-28 19:42:28,Live Chat,Inbound,Complaint Inquiry,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+54,CUS-00065,TKT-2026-000030,4,2026-09-02 17:28:59,Live Chat,Inbound,Complaint Inquiry,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+55,CUS-00067,TKT-2026-000031,4,2026-09-08 08:26:29,Live Chat,Inbound,Service Request,Customer reported: Customer had to repeat the issue to several associates.,Investigate and respond within SLA
+56,CUS-00040,TKT-2026-000032,4,2026-09-08 08:53:04,Phone,Inbound,Service Request,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+57,CUS-00044,TKT-2026-000033,8,2026-09-11 06:20:47,Phone,Inbound,Complaint Inquiry,Customer reported: Password reset email is not arriving and the customer is locked out.,Investigate and respond within SLA
+58,CUS-00052,TKT-2026-000034,4,2026-09-11 17:59:39,Live Chat,Inbound,Service Request,Customer reported: Connection drops several times a day.,Investigate and respond within SLA
+59,CUS-00056,TKT-2026-000035,8,2026-09-17 12:10:10,Phone,Inbound,Account Question,Customer reported: Invoice total is higher than the agreed plan price.,Investigate and respond within SLA
+60,CUS-00090,TKT-2026-000036,6,2026-09-19 00:47:26,Phone,Inbound,Complaint Inquiry,Customer reported: Customer wants to cancel the subscription at the end of the billing cycle.,Investigate and respond within SLA
+61,CUS-00087,TKT-2026-000037,8,2026-09-19 20:17:54,Phone,Inbound,Complaint Inquiry,Customer reported: Two identical charges appear on the card statement.,Investigate and respond within SLA
+62,CUS-00100,TKT-2026-000038,4,2026-09-20 14:22:37,Email,Inbound,Service Request,Customer reported: Service was cancelled but the prepaid amount was not returned.,Investigate and respond within SLA
+63,CUS-00055,TKT-2026-000039,4,2026-09-20 21:31:16,Live Chat,Inbound,Complaint Inquiry,Customer reported: Password reset email is not arriving and the customer is locked out.,Investigate and respond within SLA
+64,CUS-00028,TKT-2026-000040,7,2026-09-22 14:27:16,Phone,Inbound,Complaint Inquiry,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+65,CUS-00079,TKT-2026-000041,8,2026-09-24 17:10:04,Phone,Inbound,Service Request,Customer reported: Customer had to repeat the issue to several associates.,Investigate and respond within SLA
+66,CUS-00016,TKT-2026-000042,6,2026-09-25 09:01:43,Phone,Inbound,Service Request,Customer reported: Connection drops several times a day.,Investigate and respond within SLA
+67,CUS-00080,TKT-2026-000043,4,2026-09-28 01:38:29,Phone,Inbound,Account Question,Customer reported: Password reset email is not arriving and the customer is locked out.,Investigate and respond within SLA
+68,CUS-00061,TKT-2026-000044,6,2026-09-30 04:06:19,Phone,Inbound,Complaint Inquiry,Customer reported: Service was cancelled but the prepaid amount was not returned.,Investigate and respond within SLA
+69,CUS-00067,TKT-2026-000045,6,2026-10-01 22:14:15,Email,Inbound,Service Request,Customer reported: Connection drops several times a day.,Investigate and respond within SLA
+70,CUS-00055,TKT-2026-000046,4,2026-10-02 03:22:25,Email,Inbound,Service Request,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+71,CUS-00065,TKT-2026-000047,4,2026-10-03 09:29:35,Phone,Inbound,Complaint Inquiry,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+72,CUS-00049,TKT-2026-000048,8,2026-10-04 10:10:13,Email,Inbound,Service Request,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+73,CUS-00048,TKT-2026-000049,8,2026-10-11 14:26:21,Phone,Inbound,Service Request,Customer reported: Customer had to repeat the issue to several associates.,Investigate and respond within SLA
+74,CUS-00041,TKT-2026-000050,6,2026-10-12 11:06:17,Phone,Inbound,Complaint Inquiry,Customer reported: Customer had to repeat the issue to several associates.,Investigate and respond within SLA
+75,CUS-00014,TKT-2026-000051,6,2026-10-13 14:39:40,Live Chat,Inbound,Complaint Inquiry,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+76,CUS-00085,TKT-2026-000052,6,2026-10-17 02:40:11,Live Chat,Inbound,Complaint Inquiry,Customer reported: Invoice total is higher than the agreed plan price.,Investigate and respond within SLA
+77,CUS-00023,TKT-2026-000053,8,2026-10-20 06:35:46,Phone,Inbound,Complaint Inquiry,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+78,CUS-00091,TKT-2026-000054,7,2026-10-21 13:22:02,Phone,Inbound,Complaint Inquiry,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+79,CUS-00097,TKT-2026-000055,8,2026-10-22 00:16:34,Email,Inbound,Complaint Inquiry,Customer reported: Service was cancelled but the prepaid amount was not returned.,Investigate and respond within SLA
+80,CUS-00071,TKT-2026-000056,7,2026-10-22 00:42:32,Phone,Inbound,Complaint Inquiry,Customer reported: Customer wants to cancel the subscription at the end of the billing cycle.,Investigate and respond within SLA
+81,CUS-00029,TKT-2026-000057,6,2026-10-22 05:09:15,Phone,Inbound,Account Question,Customer reported: Invoice total is higher than the agreed plan price.,Investigate and respond within SLA
+82,CUS-00011,TKT-2026-000058,4,2026-10-27 04:22:08,Phone,Inbound,Complaint Inquiry,Customer reported: Two identical charges appear on the card statement.,Investigate and respond within SLA
+83,CUS-00044,TKT-2026-000059,5,2026-10-31 18:14:50,Email,Inbound,Complaint Inquiry,Customer reported: Two identical charges appear on the card statement.,Investigate and respond within SLA
+84,CUS-00055,TKT-2026-000060,6,2026-11-07 04:51:41,Live Chat,Inbound,Complaint Inquiry,Customer reported: Two identical charges appear on the card statement.,Investigate and respond within SLA
+85,CUS-00031,TKT-2026-000061,6,2026-11-07 17:53:00,Email,Inbound,Complaint Inquiry,Customer reported: Customer wants to cancel the subscription at the end of the billing cycle.,Investigate and respond within SLA
+86,CUS-00039,TKT-2026-000062,6,2026-11-08 05:59:57,Phone,Inbound,Account Question,Customer reported: Password reset email is not arriving and the customer is locked out.,Investigate and respond within SLA
+87,CUS-00023,TKT-2026-000063,5,2026-11-08 15:54:49,Phone,Inbound,Complaint Inquiry,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+88,CUS-00057,TKT-2026-000064,7,2026-11-11 04:20:38,Phone,Inbound,Complaint Inquiry,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+89,CUS-00095,TKT-2026-000065,8,2026-11-11 14:38:20,Phone,Inbound,Complaint Inquiry,Customer reported: Invoice total is higher than the agreed plan price.,Investigate and respond within SLA
+90,CUS-00054,TKT-2026-000066,6,2026-11-11 15:32:14,Live Chat,Inbound,Account Question,Customer reported: Invoice total is higher than the agreed plan price.,Investigate and respond within SLA
+91,CUS-00031,TKT-2026-000067,7,2026-11-15 15:19:33,Phone,Inbound,Complaint Inquiry,Customer reported: Invoice total is higher than the agreed plan price.,Investigate and respond within SLA
+92,CUS-00053,TKT-2026-000068,6,2026-11-16 03:14:23,Email,Inbound,Complaint Inquiry,Customer reported: Service was cancelled but the prepaid amount was not returned.,Investigate and respond within SLA
+93,CUS-00022,TKT-2026-000069,4,2026-11-18 14:00:32,Live Chat,Inbound,Service Request,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+94,CUS-00028,TKT-2026-000070,7,2026-11-20 13:34:08,Phone,Inbound,Complaint Inquiry,Customer reported: Connection drops several times a day.,Investigate and respond within SLA
+95,CUS-00091,TKT-2026-000071,6,2026-11-20 16:28:57,Email,Inbound,Service Request,Customer reported: Customer asks when the requested upgrade will become active.,Investigate and respond within SLA
+96,CUS-00095,TKT-2026-000072,7,2026-11-22 08:29:04,Phone,Inbound,Complaint Inquiry,Customer reported: Invoice total is higher than the agreed plan price.,Investigate and respond within SLA
+97,CUS-00060,TKT-2026-000073,7,2026-11-22 14:38:11,Email,Inbound,Account Question,Customer reported: Invoice total is higher than the agreed plan price.,Investigate and respond within SLA
+98,CUS-00067,TKT-2026-000074,5,2026-11-23 05:47:36,Phone,Inbound,Service Request,Customer reported: Customer asks when the requested upgrade will become active.,Investigate and respond within SLA
+99,CUS-00086,TKT-2026-000075,4,2026-11-24 09:29:04,Phone,Inbound,Complaint Inquiry,Customer reported: Connection drops several times a day.,Investigate and respond within SLA
+100,CUS-00073,TKT-2026-000077,4,2026-11-26 00:52:06,Email,Inbound,Account Question,Customer reported: Password reset email is not arriving and the customer is locked out.,Investigate and respond within SLA
+101,CUS-00095,TKT-2026-000078,6,2026-11-27 02:37:12,Phone,Inbound,Complaint Inquiry,Customer reported: Password reset email is not arriving and the customer is locked out.,Investigate and respond within SLA
+102,CUS-00071,TKT-2026-000080,5,2026-11-30 16:14:46,Phone,Inbound,Complaint Inquiry,Customer reported: Password reset email is not arriving and the customer is locked out.,Investigate and respond within SLA
+103,CUS-00045,TKT-2026-000083,7,2026-12-08 15:22:52,Phone,Inbound,Account Question,Customer reported: Password reset email is not arriving and the customer is locked out.,Investigate and respond within SLA
+104,CUS-00030,TKT-2026-000084,8,2026-12-08 20:09:51,Live Chat,Inbound,Complaint Inquiry,Customer reported: Service was cancelled but the prepaid amount was not returned.,Investigate and respond within SLA
+105,CUS-00067,TKT-2026-000085,5,2026-12-08 20:11:09,Phone,Inbound,Service Request,Customer reported: Customer asks when the requested upgrade will become active.,Investigate and respond within SLA
+106,CUS-00052,TKT-2026-000086,7,2026-12-08 21:00:47,Phone,Inbound,Service Request,Customer reported: Customer asks when the requested upgrade will become active.,Investigate and respond within SLA
+107,CUS-00047,TKT-2026-000087,7,2026-12-09 17:43:10,Phone,Inbound,Account Question,Customer reported: Two identical charges appear on the card statement.,Investigate and respond within SLA
+108,CUS-00015,TKT-2026-000088,6,2026-12-09 21:35:36,Email,Inbound,Service Request,Customer reported: Connection drops several times a day.,Investigate and respond within SLA
+109,CUS-00084,TKT-2026-000090,7,2026-12-11 00:31:50,Phone,Inbound,Service Request,Customer reported: Service was cancelled but the prepaid amount was not returned.,Investigate and respond within SLA
+110,CUS-00094,TKT-2026-000092,4,2026-12-11 12:15:39,Phone,Inbound,Service Request,Customer reported: Customer wants to cancel the subscription at the end of the billing cycle.,Investigate and respond within SLA
+111,CUS-00093,TKT-2026-000093,4,2026-12-12 00:02:21,Phone,Inbound,Service Request,Customer reported: Order is past the promised delivery date with no tracking update.,Investigate and respond within SLA
+112,CUS-00034,TKT-2026-000094,8,2026-12-12 06:40:08,Phone,Inbound,Account Question,Customer reported: Two identical charges appear on the card statement.,Investigate and respond within SLA
+113,CUS-00025,TKT-2026-000096,5,2026-12-13 21:15:00,Live Chat,Inbound,Complaint Inquiry,Customer reported: Two identical charges appear on the card statement.,Investigate and respond within SLA
+114,CUS-00038,TKT-2026-000097,6,2026-12-14 17:36:29,Phone,Inbound,Complaint Inquiry,Customer reported: Customer wants to cancel the subscription at the end of the billing cycle.,Investigate and respond within SLA
+115,CUS-00091,TKT-2026-000099,7,2026-12-16 04:41:38,Live Chat,Inbound,Account Question,Customer reported: Two identical charges appear on the card statement.,Investigate and respond within SLA
+116,CUS-00055,TKT-2026-000100,4,2026-12-16 08:22:09,Live Chat,Inbound,Account Question,Customer reported: Two identical charges appear on the card statement.,Investigate and respond within SLA
+117,CUS-00080,TKT-2026-000043,4,2026-09-28 04:08:01,Email,Outbound,Service Request,"Acknowledged 'locked out of online account', explained the next steps and expected timeline.",Update the customer when resolved
+118,CUS-00055,TKT-2026-000039,4,2026-09-20 22:54:21,Email,Outbound,Complaint Inquiry,"Acknowledged 'locked out of online account', explained the next steps and expected timeline.",Update the customer when resolved
+119,CUS-00044,TKT-2026-000002,6,2026-06-20 03:40:37,Phone,Outbound,Service Request,"Acknowledged 'status of plan upgrade', explained the next steps and expected timeline.",Update the customer when resolved
+120,CUS-00029,TKT-2026-000028,6,2026-08-28 16:37:52,Phone,Outbound,Complaint Inquiry,"Acknowledged 'incorrect amount on monthly invoice', explained the next steps and expected timeline.",Update the customer when resolved
+121,CUS-00062,TKT-2026-000025,6,2026-08-23 12:18:08,Email,Outbound,Complaint Inquiry,"Acknowledged 'cancel subscription', explained the next steps and expected timeline.",Update the customer when resolved
+122,CUS-00082,TKT-2026-000016,7,2026-08-07 03:48:46,Phone,Outbound,Complaint Inquiry,"Acknowledged 'equipment order has not arrived', explained the next steps and expected timeline.",Update the customer when resolved
+123,CUS-00039,TKT-2026-000062,6,2026-11-08 08:14:45,Email,Outbound,Service Request,"Acknowledged 'locked out of online account', explained the next steps and expected timeline.",Update the customer when resolved
+124,CUS-00040,TKT-2026-000032,4,2026-09-08 10:11:19,Phone,Outbound,Service Request,"Acknowledged 'equipment order has not arrived', explained the next steps and expected timeline.",Update the customer when resolved
+125,CUS-00071,TKT-2026-000080,5,2026-11-30 18:40:18,Email,Outbound,Complaint Inquiry,"Acknowledged 'locked out of online account', explained the next steps and expected timeline.",Update the customer when resolved
+126,CUS-00098,TKT-2026-000027,7,2026-08-28 09:23:43,Email,Outbound,Complaint Inquiry,"Acknowledged 'intermittent service connection', explained the next steps and expected timeline.",Update the customer when resolved
+127,CUS-00014,TKT-2026-000051,6,2026-10-13 16:28:26,Email,Outbound,Complaint Inquiry,"Acknowledged 'equipment order has not arrived', explained the next steps and expected timeline.",Update the customer when resolved
+128,CUS-00067,TKT-2026-000031,4,2026-09-08 23:27:17,Email,Outbound,Service Request,"Acknowledged 'unhappy with previous support contact', explained the next steps and expected timeline.",Update the customer when resolved
+129,CUS-00091,TKT-2026-000071,6,2026-11-21 14:56:08,Email,Outbound,Service Request,"Acknowledged 'status of plan upgrade', explained the next steps and expected timeline.",Update the customer when resolved
+130,CUS-00016,TKT-2026-000042,6,2026-09-25 11:28:20,Email,Outbound,Service Request,"Acknowledged 'intermittent service connection', explained the next steps and expected timeline.",Update the customer when resolved
+131,CUS-00087,TKT-2026-000037,8,2026-09-19 23:33:46,Phone,Outbound,Complaint Inquiry,"Acknowledged 'charged twice for the same month', explained the next steps and expected timeline.",Update the customer when resolved
+132,CUS-00048,TKT-2026-000049,8,2026-10-11 21:52:11,Email,Outbound,Service Request,"Acknowledged 'unhappy with previous support contact', explained the next steps and expected timeline.",Update the customer when resolved
+133,CUS-00055,TKT-2026-000060,6,2026-11-07 06:05:58,Phone,Outbound,Complaint Inquiry,"Acknowledged 'charged twice for the same month', explained the next steps and expected timeline.",Update the customer when resolved
+134,CUS-00022,TKT-2026-000069,4,2026-11-18 20:48:29,Phone,Outbound,Service Request,"Acknowledged 'equipment order has not arrived', explained the next steps and expected timeline.",Update the customer when resolved
+135,CUS-00055,TKT-2026-000046,4,2026-10-02 10:10:24,Email,Outbound,Service Request,"Acknowledged 'equipment order has not arrived', explained the next steps and expected timeline.",Update the customer when resolved
+136,CUS-00028,TKT-2026-000040,7,2026-09-22 15:39:42,Phone,Outbound,Complaint Inquiry,"Acknowledged 'equipment order has not arrived', explained the next steps and expected timeline.",Update the customer when resolved
+137,CUS-00052,TKT-2026-000034,4,2026-09-11 19:53:43,Phone,Outbound,Service Request,"Acknowledged 'intermittent service connection', explained the next steps and expected timeline.",Update the customer when resolved
+138,CUS-00065,TKT-2026-000047,4,2026-10-04 00:35:10,Phone,Outbound,Complaint Inquiry,"Acknowledged 'equipment order has not arrived', explained the next steps and expected timeline.",Update the customer when resolved
+139,CUS-00054,TKT-2026-000066,6,2026-11-11 21:34:42,Phone,Outbound,Service Request,"Acknowledged 'incorrect amount on monthly invoice', explained the next steps and expected timeline.",Update the customer when resolved
+140,CUS-00057,TKT-2026-000064,7,2026-11-11 06:59:15,Phone,Outbound,Complaint Inquiry,"Acknowledged 'equipment order has not arrived', explained the next steps and expected timeline.",Update the customer when resolved
+141,CUS-00073,TKT-2026-000077,4,2026-11-26 02:04:18,Phone,Outbound,Service Request,"Acknowledged 'locked out of online account', explained the next steps and expected timeline.",Update the customer when resolved
+142,CUS-00038,TKT-2026-000013,4,2026-07-24 12:13:02,Email,Outbound,Service Request,"Acknowledged 'refund for cancelled service', explained the next steps and expected timeline.",Update the customer when resolved
+143,CUS-00031,TKT-2026-000061,6,2026-11-07 23:22:37,Phone,Outbound,Complaint Inquiry,"Acknowledged 'cancel subscription', explained the next steps and expected timeline.",Update the customer when resolved
+144,CUS-00079,TKT-2026-000041,8,2026-09-24 20:08:20,Phone,Outbound,Service Request,"Acknowledged 'unhappy with previous support contact', explained the next steps and expected timeline.",Update the customer when resolved
+145,CUS-00047,TKT-2026-000087,7,2026-12-09 23:39:21,Phone,Outbound,Service Request,"Acknowledged 'charged twice for the same month', explained the next steps and expected timeline.",Update the customer when resolved
+146,CUS-00027,TKT-2026-000024,8,2026-08-21 23:15:45,Phone,Outbound,Complaint Inquiry,"Acknowledged 'charged twice for the same month', explained the next steps and expected timeline.",Update the customer when resolved
+147,CUS-00025,TKT-2026-000021,6,2026-08-18 08:03:23,Phone,Outbound,Service Request,"Acknowledged 'cancel subscription', explained the next steps and expected timeline.",Update the customer when resolved
+148,CUS-00086,TKT-2026-000075,4,2026-11-24 12:29:05,Phone,Outbound,Complaint Inquiry,"Acknowledged 'intermittent service connection', explained the next steps and expected timeline.",Update the customer when resolved
+149,CUS-00039,TKT-2026-000003,5,2026-06-22 22:33:53,Email,Outbound,Service Request,"Acknowledged 'status of plan upgrade', explained the next steps and expected timeline.",Update the customer when resolved
+150,CUS-00015,TKT-2026-000088,6,2026-12-10 09:36:34,Email,Outbound,Service Request,"Acknowledged 'intermittent service connection', explained the next steps and expected timeline.",Update the customer when resolved
+151,CUS-00071,TKT-2026-000056,7,2026-10-22 01:43:24,Phone,Outbound,Complaint Inquiry,"Acknowledged 'cancel subscription', explained the next steps and expected timeline.",Update the customer when resolved
+152,CUS-00018,TKT-2026-000015,4,2026-08-05 01:32:38,Email,Outbound,Service Request,"Acknowledged 'equipment order has not arrived', explained the next steps and expected timeline.",Update the customer when resolved
+153,CUS-00049,TKT-2026-000048,8,2026-10-04 12:55:57,Email,Outbound,Service Request,"Acknowledged 'equipment order has not arrived', explained the next steps and expected timeline.",Update the customer when resolved
+154,CUS-00091,TKT-2026-000010,4,2026-07-11 10:27:34,Phone,Outbound,Service Request,"Acknowledged 'cancel subscription', explained the next steps and expected timeline.",Update the customer when resolved
+155,CUS-00038,TKT-2026-000097,6,2026-12-14 20:26:50,Phone,Outbound,Complaint Inquiry,"Acknowledged 'cancel subscription', explained the next steps and expected timeline.",Update the customer when resolved
+156,CUS-00072,TKT-2026-000017,6,2026-08-12 03:59:43,Email,Outbound,Service Request,"Acknowledged 'equipment order has not arrived', explained the next steps and expected timeline.",Update the customer when resolved
+157,CUS-00010,,4,2026-08-02 15:30:00,Live Chat,Inbound,Account Question,Asked how to update the card used for automatic payments; guided in portal.,
+158,CUS-00098,,8,2026-10-31 11:00:00,Phone,Inbound,Account Question,Asked to confirm the plan renewal date; confirmed.,
+159,CUS-00039,,6,2026-07-10 14:30:00,Email,Inbound,Service Request,Requested a copy of the latest invoice; emailed it.,
+160,CUS-00019,,5,2026-09-03 18:15:00,Email,Inbound,General,Asked about holiday support hours; shared the schedule.,
+161,CUS-00096,,7,2026-07-01 11:00:00,Email,Inbound,Account Question,Asked how to update the card used for automatic payments; guided in portal.,
+162,CUS-00057,,5,2026-08-16 09:00:00,Phone,Inbound,Service Request,Asked to add an authorized contact; sent the verification form.,
+163,CUS-00072,,8,2026-07-03 14:00:00,Phone,Inbound,Account Question,Asked to confirm the plan renewal date; confirmed.,
+164,CUS-00038,,4,2026-06-21 18:30:00,Phone,Inbound,Service Request,Requested a copy of the latest invoice; emailed it.,
+165,CUS-00096,,6,2026-07-29 11:15:00,Phone,Inbound,General,Asked about holiday support hours; shared the schedule.,
+166,CUS-00035,,6,2026-11-09 17:00:00,Phone,Inbound,Service Request,Asked to add an authorized contact; sent the verification form.,
+167,CUS-00081,,7,2026-07-23 17:30:00,Live Chat,Inbound,Service Request,Requested a copy of the latest invoice; emailed it.,
+168,CUS-00026,,4,2026-08-09 13:00:00,Email,Inbound,Account Question,Asked how to update the card used for automatic payments; guided in portal.,
+169,CUS-00038,,4,2026-09-19 17:30:00,Live Chat,Inbound,Account Question,Asked how to update the card used for automatic payments; guided in portal.,
+170,CUS-00043,,8,2026-08-12 14:30:00,Email,Inbound,Account Question,Asked to confirm the plan renewal date; confirmed.,
+171,CUS-00064,,8,2026-06-24 15:00:00,Email,Inbound,Service Request,Requested a copy of the latest invoice; emailed it.,
+172,CUS-00040,,7,2026-11-24 12:15:00,Live Chat,Inbound,Account Question,Asked how to update the card used for automatic payments; guided in portal.,
+173,CUS-00090,,4,2026-09-07 15:30:00,Phone,Inbound,Service Request,Requested a copy of the latest invoice; emailed it.,
+174,CUS-00009,,4,2026-08-24 16:30:00,Phone,Inbound,General,Asked about holiday support hours; shared the schedule.,
+175,CUS-00020,,4,2026-08-27 18:45:00,Phone,Inbound,Service Request,Requested a copy of the latest invoice; emailed it.,
+176,CUS-00020,,7,2026-07-27 12:30:00,Phone,Inbound,General,Asked about holiday support hours; shared the schedule.,
+177,CUS-00046,,8,2026-09-07 09:15:00,Live Chat,Inbound,Account Question,Asked to confirm the plan renewal date; confirmed.,
+178,CUS-00030,,6,2026-11-02 13:30:00,Email,Inbound,Account Question,Asked to confirm the plan renewal date; confirmed.,
+179,CUS-00072,,6,2026-11-29 11:45:00,Email,Inbound,Service Request,Requested a copy of the latest invoice; emailed it.,
+180,CUS-00047,,5,2026-11-26 13:30:00,Live Chat,Inbound,Account Question,Asked to confirm the plan renewal date; confirmed.,
+181,CUS-00089,,4,2026-07-16 11:45:00,Phone,Inbound,Account Question,Asked to confirm the plan renewal date; confirmed.,
+182,CUS-00047,,6,2026-09-05 13:45:00,Email,Inbound,Account Question,Asked how to update the card used for automatic payments; guided in portal.,
+183,CUS-00051,,6,2026-07-02 11:30:00,Live Chat,Inbound,Account Question,Asked to confirm the plan renewal date; confirmed.,
+184,CUS-00097,,7,2026-08-15 16:15:00,Email,Inbound,Service Request,Requested a copy of the latest invoice; emailed it.,
+185,CUS-00046,,7,2026-07-21 11:30:00,Email,Inbound,Account Question,Asked to confirm the plan renewal date; confirmed.,
+186,CUS-00059,,8,2026-11-16 11:15:00,Phone,Inbound,General,Asked about holiday support hours; shared the schedule.,
+187,CUS-00068,,7,2026-08-25 15:00:00,Live Chat,Inbound,Service Request,Requested a copy of the latest invoice; emailed it.,
+188,CUS-00072,,6,2026-07-06 13:15:00,Live Chat,Inbound,Service Request,Requested a copy of the latest invoice; emailed it.,
+189,CUS-00028,,8,2026-09-10 10:45:00,Email,Inbound,Account Question,Asked to confirm the plan renewal date; confirmed.,
+190,CUS-00083,,6,2026-08-01 14:00:00,Live Chat,Inbound,Account Question,Asked to confirm the plan renewal date; confirmed.,
+191,CUS-00077,,5,2026-07-05 12:00:00,Live Chat,Inbound,Service Request,Asked to add an authorized contact; sent the verification form.,
+192,CUS-00094,,6,2026-11-03 08:45:00,Email,Inbound,General,Asked about holiday support hours; shared the schedule.,
+193,CUS-00022,,8,2026-11-20 12:15:00,Live Chat,Inbound,Account Question,Asked how to update the card used for automatic payments; guided in portal.,
+194,CUS-00075,,6,2026-07-20 14:45:00,Email,Inbound,Service Request,Asked to add an authorized contact; sent the verification form.,
+195,CUS-00068,,4,2026-06-22 13:30:00,Email,Inbound,Service Request,Asked to add an authorized contact; sent the verification form.,
+196,CUS-00022,,5,2026-08-31 09:00:00,Email,Inbound,General,Asked about holiday support hours; shared the schedule.,
+197,CUS-00048,,6,2026-08-21 11:45:00,Email,Inbound,General,Asked about holiday support hours; shared the schedule.,
+198,CUS-00021,,4,2026-06-20 15:30:00,Email,Inbound,Account Question,Asked to confirm the plan renewal date; confirmed.,
+199,CUS-00014,,5,2026-12-10 14:00:00,Live Chat,Inbound,Account Question,Asked how to update the card used for automatic payments; guided in portal.,
+200,CUS-00040,,8,2026-11-01 10:30:00,Email,Inbound,Service Request,Asked to add an authorized contact; sent the verification form.,

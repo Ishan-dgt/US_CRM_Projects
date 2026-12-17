@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% import "_macros.html" as m %}{% block title %}Log interaction{% endblock %}
+{% block body %}
+<h1>Log interaction</h1>
+<form method="post" class="card form">{{ m.csrf() }}
+  <label>Customer ID<input name="customer_id" value="{{ v.customer_id }}" required></label>
+  <label>Ticket ID (optional)<input name="ticket_id" value="{{ v.ticket_id }}"></label>
+  <label>Channel<select name="channel">{{ m.options(CHANNELS, v.channel) }}</select></label>
+  <label>Direction<select name="direction">{{ m.options(['Inbound','Outbound'], v.direction) }}</select></label>
+  <label>Inquiry type<select name="inquiry_type">{{ m.options(INQUIRY_TYPES, v.inquiry_type) }}</select></label>
+  <label class="wide">Discussion summary<textarea name="summary" required>{{ v.summary }}</textarea></label>
+  <label class="wide">Next action<input name="next_action" value="{{ v.next_action }}"></label>
+  <div class="wide"><button>Save interaction</button></div>
+</form>
+{% endblock %}

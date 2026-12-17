@@ -1,0 +1,31 @@
+{% extends "base.html" %}{% import "_macros.html" as m %}{% block title %}Dashboard{% endblock %}
+{% block body %}
+<h1>Customer service dashboard</h1>
+<p class="muted">As of {{ as_of|usdt }} US Central. Synthetic data.</p>
+{% if overdue %}<div class="flash warn">{{ overdue }} follow-up(s) overdue. <a href="{{ url_for('engagement.followups', view='overdue') }}">Review</a></div>{% endif %}
+{% if breached %}<div class="flash warn">{{ breached }} unresolved ticket(s) past the resolution SLA. <a href="{{ url_for('tickets.index', sla='Breached', status='Unresolved') }}">Review</a></div>{% endif %}
+<form id="filters" class="toolbar">
+  <label>From <input type="month" name="start"></label><label>To <input type="month" name="end"></label>
+  <select name="state">{{ m.options(STATES, '', 'All states') }}</select>
+  <select name="category">{{ m.options(CATEGORIES, '', 'All categories') }}</select>
+  <select name="priority">{{ m.options(PRIORITIES, '', 'All priorities') }}</select>
+  {% if g.user.role != 'Associate' %}<select name="associate"><option value="">All associates</option>{% for a in associates %}<option value="{{ a.associate_id }}">{{ a.full_name }}</option>{% endfor %}</select>
+  {% else %}<label class="muted"><input type="checkbox" name="associate" value="{{ g.user.associate_id }}"> My work only</label>{% endif %}
+  <button type="reset" class="alt">Clear</button>
+</form>
+<div id="kpis" class="kpis"></div>
+<div class="grid">
+  <div class="card"><h2>Monthly ticket and complaint trend</h2><div class="chart"><canvas id="trend" aria-label="Monthly tickets"></canvas></div></div>
+  <div class="card"><h2>Monthly quality: SLA and CSAT</h2><div class="chart"><canvas id="quality" aria-label="SLA and CSAT by month"></canvas></div></div>
+  <div class="card"><h2>Tickets by status</h2><div class="chart"><canvas id="status"></canvas></div></div>
+  <div class="card"><h2>Tickets by category</h2><div class="chart"><canvas id="category"></canvas></div></div>
+  <div class="card"><h2>Tickets by priority</h2><div class="chart"><canvas id="priority"></canvas></div></div>
+  <div class="card"><h2>This month vs last month</h2><table id="comparison"></table>
+    <details><summary>Monthly data table</summary><table id="monthlyTable"></table></details></div>
+</div>
+<div class="card scroll" style="margin-top:16px"><h2>{{ 'My performance' if g.user.role == 'Associate' else 'Associate performance' }}</h2><table id="associates"></table></div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='vendor/chart.umd.js') }}"></script>
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+{% endblock %}

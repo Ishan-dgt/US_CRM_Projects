@@ -1,0 +1,47 @@
+{% extends "base.html" %}{% import "_macros.html" as m %}{% block title %}{{ t.ticket_id }}{% endblock %}
+{% block body %}
+<h1>{{ t.ticket_id }} <span class="muted">{{ t.subject }}</span></h1>
+<div class="toolbar">
+  <a class="btn" href="{{ url_for('engagement.new_interaction', customer_id=t.customer_id, ticket_id=t.ticket_id) }}">Log interaction</a>
+  <a class="btn alt" href="{{ url_for('engagement.new_followup', customer_id=t.customer_id, ticket_id=t.ticket_id) }}">Schedule follow-up</a>
+  {% if t.status in ['Resolved','Closed'] and not feedback %}<a class="btn alt" href="{{ url_for('engagement.new_feedback', tid=t.ticket_id) }}">Record feedback</a>{% endif %}
+</div>
+<div class="grid">
+  <div class="card"><h2>Details</h2><dl class="dl">
+    <dt>Customer</dt><dd><a href="{{ url_for('customers.detail', cid=t.customer_id) }}">{{ t.customer_name }}</a> ({{ t.customer_id }})</dd>
+    <dt>Category</dt><dd>{{ t.category }}{{ ' · Complaint' if t.complaint_id }}</dd>
+    <dt>Priority</dt><dd>{{ m.badge(t.priority) }}</dd><dt>Status</dt><dd>{{ m.badge(t.status) }}</dd>
+    <dt>Owner</dt><dd>{{ t.associate_name }}</dd><dt>Created</dt><dd>{{ t.created_at|usdt }} CT</dd>
+    <dt>Description</dt><dd>{{ t.description }}</dd>
+    {% if t.complaint_id %}<dt>Received by</dt><dd>{{ t.received_channel }}</dd><dt>Wants</dt><dd>{{ t.desired_outcome }}</dd>{% endif %}
+    {% if t.resolution_notes %}<dt>Resolution</dt><dd>{{ t.resolution_notes }}</dd>{% endif %}
+  </dl></div>
+  <div class="card"><h2>SLA (illustrative targets)</h2><dl class="dl">
+    <dt>First response due</dt><dd>{{ t.first_response_due|usdt }}</dd>
+    <dt>First response</dt><dd>{{ t.first_response_at|usdt }} {{ m.badge(sla.first_response) }}</dd>
+    <dt>Resolution due</dt><dd>{{ t.resolution_due|usdt }}</dd>
+    <dt>Resolved</dt><dd>{{ t.resolved_at|usdt }} {{ m.badge(sla.label) }}</dd>
+    {% if t.escalated_at %}<dt>Escalated</dt><dd>{{ t.escalated_at|usdt }}<br>{{ t.escalation_reason }}</dd>{% endif %}
+  </dl>
+  {% if feedback %}<h2 style="margin-top:14px">Customer feedback</h2><p>{{ feedback.rating }}/5 · NPS {{ feedback.nps }} · {{ feedback.category }}<br>{{ feedback.comments or '' }}</p>{% endif %}</div>
+  {% if editable and next_statuses %}<div class="card"><h2>Update status</h2>
+    <form method="post" action="{{ url_for('tickets.status', tid=t.ticket_id) }}">{{ m.csrf() }}
+      <p><select name="status">{{ m.options(next_statuses, '') }}</select></p>
+      <textarea name="notes" placeholder="Resolution notes or escalation reason"></textarea><button>Update</button></form>
+  </div>{% endif %}
+  {% if g.user.role != 'Associate' and t.status != 'Closed' %}<div class="card"><h2>Supervisor actions</h2>
+    <form method="post" action="{{ url_for('tickets.assign', tid=t.ticket_id) }}" class="toolbar">{{ m.csrf() }}
+      <select name="assigned_to">{% for a in associates %}<option value="{{ a.associate_id }}" {{ 'selected' if a.associate_id == t.assigned_to }}>{{ a.full_name }}</option>{% endfor %}</select>
+      <select name="priority">{{ m.options(PRIORITIES, t.priority) }}</select><button>Save</button></form></div>{% endif %}
+  {% if editable and t.complaint_id %}<div class="card"><h2>Root cause</h2>
+    <form method="post" action="{{ url_for('tickets.root_cause', tid=t.ticket_id) }}">{{ m.csrf() }}
+      <input name="root_cause" value="{{ t.root_cause or '' }}" maxlength="200" style="width:100%"><p><button>Save</button></p></form></div>{% endif %}
+</div>
+<div class="card" style="margin-top:16px"><h2>Conversation</h2><ul class="timeline">
+  {% for i in interactions %}<li><strong>{{ i.direction }} {{ i.channel }}</strong><br>{{ i.summary }}{% if i.next_action %}<br><em>Next: {{ i.next_action }}</em>{% endif %}<br><small>{{ i.occurred_at|usdt }} CT · {{ i.who }}</small></li>
+  {% else %}<li>No interactions yet.</li>{% endfor %}</ul></div>
+<div class="card scroll"><h2>Follow-ups</h2><table><tr><th>Scheduled (CT)</th><th>Method</th><th>Purpose</th><th>Status</th><th>Response</th></tr>
+  {% for f in followups %}<tr><td>{{ f.scheduled_at|usdt }}</td><td>{{ f.method }}</td><td>{{ f.purpose }}</td><td>{{ m.badge(f.status) }}</td><td>{{ f.customer_response or '' }}</td></tr>{% endfor %}</table></div>
+<div class="card scroll"><h2>Change history</h2><table><tr><th>When</th><th>Who</th><th>Action</th><th>Details</th></tr>
+  {% for h in history %}<tr><td>{{ h.at|usdt }}</td><td>{{ h.who or 'System' }}</td><td>{{ h.action }}</td><td>{{ h.details or '' }}</td></tr>{% endfor %}</table></div>
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends "base.html" %}{% block title %}{{ report.title }}{% endblock %}
+{% block body %}
+<h1>Reports</h1>
+<div class="tabs">{% for k, name in reports.items() %}<a class="{{ 'on' if k == report.key }}" href="{{ url_for('insights.reports', key=k) }}">{{ name }}</a>{% endfor %}</div>
+<div class="toolbar">
+  <a class="btn" href="{{ url_for('insights.export_report', key=report.key, fmt='xlsx') }}">Excel</a>
+  <a class="btn" href="{{ url_for('insights.export_report', key=report.key, fmt='pdf') }}">PDF</a>
+  <a class="btn alt" href="{{ url_for('insights.export_report', key='all', fmt='xlsx') }}">All reports (Excel)</a>
+  <a class="btn alt" href="{{ url_for('insights.export_report', key='all', fmt='pdf') }}">All reports (PDF)</a>
+</div>
+<div class="card"><h2>{{ report.title }}</h2>
+  <div class="kpis">{% for label, value in report.summary %}<div class="kpi"><span>{{ label }}</span><strong>{{ '-' if value is none else value }}</strong></div>{% endfor %}</div>
+  <h2>Insights</h2><ul>{% for x in report.insights %}<li>{{ x }}</li>{% endfor %}</ul>
+  <h2>Recommendations</h2><ul>{% for x in report.recommendations %}<li>{{ x }}</li>{% endfor %}</ul></div>
+{% for name, df in report.tables %}<div class="card scroll"><h2>{{ name }}</h2>
+  <table><tr>{% for c in df.columns %}<th>{{ c }}</th>{% endfor %}</tr>
+  {% for row in df.head(25).values.tolist() %}<tr>{% for v in row %}<td>{{ '-' if v is none or v != v else v }}</td>{% endfor %}</tr>{% endfor %}</table>
+  {% if df|length > 25 %}<p class="muted">First 25 of {{ df|length }} rows. Export for all.</p>{% endif %}</div>{% endfor %}
+<div class="card"><h2>Raw data export</h2>{% for name in datasets %}<p>{{ name|title }}: <a href="{{ url_for('insights.export_data', name=name, fmt='csv') }}">CSV</a> · <a href="{{ url_for('insights.export_data', name=name, fmt='xlsx') }}">Excel</a></p>{% endfor %}</div>
+{% endblock %}

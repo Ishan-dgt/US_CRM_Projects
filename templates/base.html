@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{% block title %}CRM{% endblock %} | US CRM</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+</head>
+<body>
+{% if g.user %}
+<div class="shell">
+  <nav>
+    <div class="brand">US CRM</div>
+    {% set ep = request.endpoint or '' %}
+    {% macro item(endpoint, label, match) %}<a href="{{ url_for(endpoint) }}" class="{{ 'on' if ep.startswith(match) }}">{{ label }}</a>{% endmacro %}
+    {{ item('insights.dashboard', 'Dashboard', 'insights.dashboard') }}
+    {{ item('customers.index', 'Customers', 'customers.') }}
+    {{ item('tickets.index', 'Tickets', 'tickets.') }}
+    {{ item('engagement.interactions', 'Interactions', 'engagement.interaction') }}
+    {{ item('engagement.followups', 'Follow-ups', 'engagement.followup') }}
+    {{ item('engagement.feedback', 'Feedback', 'engagement.feedback') }}
+    {{ item('insights.scenarios', 'Scenarios', 'insights.scenarios') }}
+    {% if g.user.role != 'Associate' %}
+      {{ item('insights.reports', 'Reports', 'insights.reports') }}
+      {{ item('admin.audit_log', 'Audit log', 'admin.audit') }}
+    {% endif %}
+    {% if g.user.role == 'Admin' %}{{ item('admin.users', 'Users', 'admin.users') }}{% endif %}
+    <div class="who">{{ g.user.full_name }}<br>{{ g.user.role }}
+      <form method="post" action="{{ url_for('auth.logout') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="alt">Log out</button>
+      </form>
+    </div>
+  </nav>
+  <main>
+{% else %}<main>{% endif %}
+    {% for cat, msg in get_flashed_messages(with_categories=true) %}<div class="flash {{ cat }}">{{ msg }}</div>{% endfor %}
+    {% block body %}{% endblock %}
+  </main>
+{% if g.user %}</div>{% endif %}
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

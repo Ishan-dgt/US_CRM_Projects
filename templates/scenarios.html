@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% import "_macros.html" as m %}{% block title %}Scenarios{% endblock %}
+{% block body %}
+<h1>US customer service scenarios</h1>
+<p class="muted">Eight fully worked cases. Open a ticket to see the conversation, follow-ups, resolution and feedback.</p>
+<div class="card scroll"><table><tr><th>Scenario</th><th>Customer</th><th>Priority</th><th>Status</th><th>Ticket</th></tr>
+{% for r in rows %}<tr><td>{{ r.scenario }}</td><td>{{ r.full_name }} ({{ r.state }})</td><td>{{ m.badge(r.priority) }}</td><td>{{ m.badge(r.status) }}</td>
+<td><a href="{{ url_for('tickets.detail', tid=r.ticket_id) }}">{{ r.ticket_id }}</a></td></tr>{% endfor %}</table></div>
+{% endblock %}

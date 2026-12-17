@@ -1,0 +1,101 @@
+feedback_id,customer_id,ticket_id,interaction_id,rating,nps,category,comments,submitted_at
+1,CUS-00001,TKT-2026-000076,,5,9,Billing,Clear explanation and the credit showed up right away.,2026-11-26 00:00:00
+2,CUS-00002,TKT-2026-000079,,4,7,Resolution Quality,"Refund arrived, but I should not have had to ask.",2026-12-01 14:00:00
+3,CUS-00003,TKT-2026-000081,,4,7,Response Speed,Good updates once I got in touch.,2026-12-07 00:00:00
+4,CUS-00004,TKT-2026-000082,,5,10,Agent Courtesy,"Calm, careful and quick.",2026-12-08 09:00:00
+5,CUS-00005,TKT-2026-000089,,4,7,Agent Courtesy,"No pushy sales, which I appreciated.",2026-12-10 09:00:00
+6,CUS-00006,TKT-2026-000091,,2,3,Response Speed,"Fixed now, but it took far too many contacts.",2026-12-12 10:00:00
+7,CUS-00008,TKT-2026-000095,,4,9,Resolution Quality,"Serious outage, but the supervisor kept us informed.",2026-12-13 17:00:00
+8,CUS-00007,TKT-2026-000098,,4,8,Response Speed,Live within about a day and someone tested it with me.,2026-12-16 10:00:00
+9,CUS-00055,TKT-2026-000060,,4,9,Billing,Issue fixed as promised.,2026-11-08 10:22:22
+10,CUS-00065,TKT-2026-000030,,3,6,Response Speed,"Resolved, but it took a while.",2026-09-06 21:29:14
+11,CUS-00085,TKT-2026-000052,,5,10,Billing,Solved on the first call.,2026-10-18 16:21:55
+12,CUS-00047,TKT-2026-000087,,5,10,Billing,Solved on the first call.,2026-12-11 09:14:05
+13,CUS-00027,TKT-2026-000024,,4,9,Billing,"Good support, a little wait.",2026-08-22 20:17:10
+14,CUS-00015,TKT-2026-000088,,4,8,Resolution Quality,Issue fixed as promised.,2026-12-13 09:29:13
+15,CUS-00071,TKT-2026-000056,,2,4,Response Speed,Too slow for something this simple.,2026-10-26 03:05:14
+16,CUS-00014,TKT-2026-000051,,4,8,Response Speed,"Good support, a little wait.",2026-10-17 11:26:34
+17,CUS-00063,TKT-2026-000004,,3,6,Product/Service,Average experience.,2026-07-02 11:33:35
+18,CUS-00037,TKT-2026-000026,,5,9,Agent Courtesy,Fast and friendly help.,2026-08-27 03:42:40
+19,CUS-00011,TKT-2026-000058,,4,7,Billing,Issue fixed as promised.,2026-10-29 16:08:59
+20,CUS-00097,TKT-2026-000055,,4,8,Response Speed,"Good support, a little wait.",2026-10-24 18:10:34
+21,CUS-00041,TKT-2026-000050,,3,8,Response Speed,"Resolved, but it took a while.",2026-10-13 18:02:46
+22,CUS-00068,TKT-2026-000001,,5,10,Agent Courtesy,Very clear explanation.,2026-06-20 22:25:17
+23,CUS-00029,TKT-2026-000028,,5,10,Billing,Very clear explanation.,2026-08-30 00:55:18
+24,CUS-00098,TKT-2026-000027,,1,1,Response Speed,Nobody called me back when expected.,2026-08-30 16:54:50
+25,CUS-00090,TKT-2026-000036,,3,6,Product/Service,Average experience.,2026-09-21 23:10:48
+26,CUS-00052,TKT-2026-000009,,4,7,Response Speed,"Good support, a little wait.",2026-07-12 07:37:28
+27,CUS-00065,TKT-2026-000014,,5,10,Agent Courtesy,Fast and friendly help.,2026-08-03 06:51:19
+28,CUS-00084,TKT-2026-000090,,5,10,Agent Courtesy,Fast and friendly help.,2026-12-14 11:04:14
+29,CUS-00065,TKT-2026-000047,,4,7,Resolution Quality,Issue fixed as promised.,2026-10-05 07:28:43
+30,CUS-00016,TKT-2026-000042,,4,7,Response Speed,"Good support, a little wait.",2026-09-27 10:24:28
+31,CUS-00071,TKT-2026-000080,,5,10,Resolution Quality,Solved on the first call.,2026-12-01 20:07:19
+32,CUS-00093,TKT-2026-000093,,3,8,Response Speed,"Resolved, but it took a while.",2026-12-16 08:53:07
+33,CUS-00050,TKT-2026-000008,,5,10,Resolution Quality,Solved on the first call.,2026-07-09 12:10:17
+34,CUS-00072,TKT-2026-000017,,5,10,Agent Courtesy,Fast and friendly help.,2026-08-14 12:25:39
+35,CUS-00080,TKT-2026-000043,,5,10,Resolution Quality,Solved on the first call.,2026-09-29 22:46:33
+36,CUS-00052,TKT-2026-000086,,5,10,Resolution Quality,Solved on the first call.,2026-12-09 15:16:09
+37,CUS-00040,TKT-2026-000032,,5,10,Resolution Quality,Solved on the first call.,2026-09-11 01:20:42
+38,CUS-00052,TKT-2026-000034,,2,4,Resolution Quality,Had to follow up more than once.,2026-09-15 13:39:26
+39,CUS-00079,TKT-2026-000041,,5,9,Agent Courtesy,Fast and friendly help.,2026-09-29 05:12:54
+40,CUS-00025,TKT-2026-000021,,1,3,Product/Service,Very frustrating experience.,2026-08-18 23:52:44
+41,CUS-00055,TKT-2026-000039,,1,1,Product/Service,Very frustrating experience.,2026-09-22 13:01:28
+42,CUS-00062,TKT-2026-000025,,5,10,Resolution Quality,Solved on the first call.,2026-08-25 23:14:28
+43,CUS-00028,TKT-2026-000040,,4,7,Response Speed,"Good support, a little wait.",2026-09-24 07:38:56
+44,CUS-00057,TKT-2026-000064,,5,10,Agent Courtesy,Very clear explanation.,2026-11-13 05:41:27
+45,CUS-00100,TKT-2026-000038,,4,9,Response Speed,"Good support, a little wait.",2026-09-22 11:09:48
+46,CUS-00039,TKT-2026-000062,,5,10,Agent Courtesy,Very clear explanation.,2026-11-09 21:51:37
+47,CUS-00067,TKT-2026-000023,,5,9,Billing,Fast and friendly help.,2026-08-19 21:46:52
+48,CUS-00049,TKT-2026-000048,,1,1,Product/Service,Very frustrating experience.,2026-10-06 20:02:15
+49,CUS-00023,TKT-2026-000063,,5,9,Resolution Quality,Solved on the first call.,2026-11-10 07:47:06
+50,CUS-00094,TKT-2026-000092,,5,9,Resolution Quality,Solved on the first call.,2026-12-14 16:19:05
+51,CUS-00066,TKT-2026-000012,,5,10,Billing,Fast and friendly help.,2026-07-18 08:29:33
+52,CUS-00080,TKT-2026-000020,,5,10,Agent Courtesy,Very clear explanation.,2026-08-19 20:29:34
+53,CUS-00067,TKT-2026-000045,,4,8,Resolution Quality,Issue fixed as promised.,2026-10-03 10:05:16
+54,CUS-00067,TKT-2026-000074,,2,5,Resolution Quality,Had to follow up more than once.,2026-12-01 13:50:43
+55,CUS-00078,TKT-2026-000006,,4,8,Response Speed,"Good support, a little wait.",2026-07-04 19:58:51
+56,CUS-00022,TKT-2026-000069,,5,10,Agent Courtesy,Fast and friendly help.,2026-11-21 23:52:38
+57,CUS-00086,TKT-2026-000075,,5,9,Resolution Quality,Solved on the first call.,2026-11-25 21:25:34
+58,CUS-00048,TKT-2026-000049,,5,10,Agent Courtesy,Very clear explanation.,2026-10-14 02:28:06
+59,CUS-00082,TKT-2026-000016,,4,7,Resolution Quality,Issue fixed as promised.,2026-08-10 09:04:47
+60,CUS-00025,TKT-2026-000096,,5,9,Billing,Very clear explanation.,2026-12-16 12:00:00
+61,CUS-00087,TKT-2026-000037,,4,9,Billing,"Good support, a little wait.",2026-09-21 14:25:49
+62,CUS-00061,TKT-2026-000044,,4,8,Response Speed,"Good support, a little wait.",2026-10-03 15:37:29
+63,CUS-00031,TKT-2026-000067,,5,10,Billing,Very clear explanation.,2026-11-18 15:53:24
+64,CUS-00054,TKT-2026-000066,,3,7,Billing,"Resolved, but it took a while.",2026-11-14 15:39:25
+65,CUS-00014,TKT-2026-000005,,5,10,Agent Courtesy,Very clear explanation.,2026-07-02 13:22:58
+66,CUS-00031,TKT-2026-000061,,4,8,Resolution Quality,Issue fixed as promised.,2026-11-10 12:59:56
+67,CUS-00038,TKT-2026-000013,,5,9,Agent Courtesy,Fast and friendly help.,2026-07-29 01:01:09
+68,CUS-00053,TKT-2026-000068,,5,10,Agent Courtesy,Fast and friendly help.,2026-11-19 01:22:34
+69,CUS-00056,TKT-2026-000035,,4,9,Billing,Issue fixed as promised.,2026-09-19 19:58:53
+70,CUS-00055,TKT-2026-000046,,5,9,Agent Courtesy,Very clear explanation.,2026-10-04 09:52:17
+71,CUS-00009,,174,5,9,Agent Courtesy,Fast and friendly help.,2026-08-24 19:30:00
+72,CUS-00057,,162,4,7,Resolution Quality,Issue fixed as promised.,2026-08-16 12:00:00
+73,CUS-00020,,176,4,8,Resolution Quality,Issue fixed as promised.,2026-07-27 15:30:00
+74,CUS-00014,,199,5,10,Agent Courtesy,Very clear explanation.,2026-12-10 17:00:00
+75,CUS-00028,,189,4,8,Response Speed,"Good support, a little wait.",2026-09-10 13:45:00
+76,CUS-00043,,170,5,10,Resolution Quality,Solved on the first call.,2026-08-12 17:30:00
+77,CUS-00035,,166,4,7,Resolution Quality,Issue fixed as promised.,2026-11-09 20:00:00
+78,CUS-00077,,191,2,4,Resolution Quality,Had to follow up more than once.,2026-07-05 15:00:00
+79,CUS-00046,,177,4,8,Resolution Quality,Issue fixed as promised.,2026-09-07 12:15:00
+80,CUS-00047,,182,4,9,Response Speed,"Good support, a little wait.",2026-09-05 16:45:00
+81,CUS-00096,,161,5,10,Agent Courtesy,Fast and friendly help.,2026-07-01 14:00:00
+82,CUS-00021,,198,4,8,Response Speed,"Good support, a little wait.",2026-06-20 18:30:00
+83,CUS-00097,,184,4,8,Response Speed,"Good support, a little wait.",2026-08-15 19:15:00
+84,CUS-00047,,180,3,6,Response Speed,"Resolved, but it took a while.",2026-11-26 16:30:00
+85,CUS-00072,,188,5,10,Resolution Quality,Solved on the first call.,2026-07-06 16:15:00
+86,CUS-00038,,164,3,6,Response Speed,"Resolved, but it took a while.",2026-06-21 21:30:00
+87,CUS-00098,,158,4,8,Resolution Quality,Issue fixed as promised.,2026-10-31 14:00:00
+88,CUS-00046,,185,5,10,Resolution Quality,Solved on the first call.,2026-07-21 14:30:00
+89,CUS-00039,,159,5,10,Agent Courtesy,Fast and friendly help.,2026-07-10 17:30:00
+90,CUS-00068,,195,5,10,Agent Courtesy,Very clear explanation.,2026-06-22 16:30:00
+91,CUS-00019,,160,3,6,Response Speed,"Resolved, but it took a while.",2026-09-03 21:15:00
+92,CUS-00064,,171,4,9,Response Speed,"Good support, a little wait.",2026-06-24 18:00:00
+93,CUS-00022,,196,5,10,Resolution Quality,Solved on the first call.,2026-08-31 12:00:00
+94,CUS-00030,,178,4,9,Resolution Quality,Issue fixed as promised.,2026-11-02 16:30:00
+95,CUS-00059,,186,5,9,Resolution Quality,Solved on the first call.,2026-11-16 14:15:00
+96,CUS-00075,,194,5,10,Resolution Quality,Solved on the first call.,2026-07-20 17:45:00
+97,CUS-00048,,197,4,9,Response Speed,"Good support, a little wait.",2026-08-21 14:45:00
+98,CUS-00068,,187,5,9,Resolution Quality,Solved on the first call.,2026-08-25 18:00:00
+99,CUS-00010,,157,4,8,Response Speed,"Good support, a little wait.",2026-08-02 18:30:00
+100,CUS-00026,,168,5,9,Resolution Quality,Solved on the first call.,2026-08-09 16:00:00

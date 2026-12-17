@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% import "_macros.html" as m %}{% block title %}Feedback{% endblock %}
+{% block body %}
+<h1>Post-resolution feedback - {{ t.ticket_id }}</h1>
+<form method="post" class="card form">{{ m.csrf() }}
+  <label>Satisfaction (1-5)<select name="rating">{{ m.options([5,4,3,2,1], '') }}</select></label>
+  <label>How likely to recommend us? (0-10)<input type="number" name="nps" min="0" max="10" required></label>
+  <label>Feedback category<select name="category">{{ m.options(FEEDBACK_CATEGORIES, '') }}</select></label>
+  <label class="wide">Customer comments<textarea name="comments"></textarea></label>
+  <div class="wide"><button>Save feedback</button></div>
+</form>
+{% endblock %}

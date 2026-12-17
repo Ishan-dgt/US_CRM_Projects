@@ -1,0 +1,101 @@
+customer_id,full_name,email,phone,street,city,state,zip_code,account_type,status,registration_date,phone_consent,do_not_call,anonymized
+CUS-00001,Olivia Bennett,olivia.bennett1@example.com,+1-408-555-0114,509 Elm St,San Jose,CA,95113,Residential,Active,2025-09-22,1,0,0
+CUS-00002,Marcus Whitfield,marcus.whitfield2@example.com,+1-512-555-0117,1779 Oak St,Austin,TX,78701,Small Business,Active,2024-10-03,1,0,0
+CUS-00003,Denise Alvarez,denise.alvarez3@example.com,+1-716-555-0104,588 Oak St,Buffalo,NY,14202,Residential,Active,2025-10-19,1,0,0
+CUS-00004,Raymond Okafor,raymond.okafor4@example.com,+1-305-555-0164,534 Pine Dr,Miami,FL,33131,Small Business,Active,2024-05-27,1,0,0
+CUS-00005,Hannah Sorensen,hannah.sorensen5@example.com,+1-509-555-0128,7459 Elm St,Spokane,WA,99201,Residential,Active,2026-05-24,1,0,0
+CUS-00006,Gregory Palmer,gregory.palmer6@example.com,+1-312-555-0189,7024 Lakeview Rd,Chicago,IL,60601,Enterprise,Active,2025-08-19,1,0,0
+CUS-00007,Priyanka Iyer,priyanka.iyer7@example.com,+1-404-555-0127,5614 Oak St,Atlanta,GA,30303,Small Business,Active,2026-02-25,1,0,0
+CUS-00008,Walter Jennings,walter.jennings8@example.com,+1-214-555-0112,5981 Lakeview Rd,Dallas,TX,75201,Enterprise,Active,2024-09-19,1,0,0
+CUS-00009,David Rivera,david.rivera9@example.com,+1-213-555-0170,4903 Lakeview Rd,Los Angeles,CA,90012,Residential,Suspended,2024-10-16,1,0,0
+CUS-00010,Michael Young,michael.young10@example.com,+1-213-555-0112,6327 Elm St,Los Angeles,CA,90012,Small Business,Cancelled,2025-02-20,1,0,0
+CUS-00011,Aisha Brooks,aisha.brooks11@example.com,+1-212-555-0177,2903 Pine Dr,New York,NY,10001,Residential,Active,2025-12-14,1,0,0
+CUS-00012,Joseph Wilson,joseph.wilson12@example.com,+1-214-555-0198,1016 Pine Dr,Dallas,TX,75201,Enterprise,Active,2026-04-28,1,0,0
+CUS-00013,Andre Hernandez,andre.hernandez13@example.com,+1-716-555-0127,8279 Sunset Blvd,Buffalo,NY,14202,Residential,Active,2024-08-10,1,0,0
+CUS-00014,Joseph Jones,joseph.jones14@example.com,+1-713-555-0154,9660 Sunset Blvd,Houston,TX,77002,Residential,Active,2025-05-25,1,0,0
+CUS-00015,Linda Jones,linda.jones15@example.com,+1-813-555-0120,7016 Oak St,Tampa,FL,33602,Residential,Active,2025-05-01,0,1,0
+CUS-00016,Richard Patel,richard.patel16@example.com,+1-704-555-0187,1976 Elm St,Charlotte,NC,28202,Residential,Inactive,2024-04-03,1,0,0
+CUS-00017,Aisha Hernandez,aisha.hernandez17@example.com,+1-408-555-0133,8301 Cedar Ln,San Jose,CA,95113,Residential,Cancelled,2024-12-27,1,0,0
+CUS-00018,Luis Brown,luis.brown18@example.com,+1-602-555-0147,2746 Maple Ave,Phoenix,AZ,85004,Residential,Active,2024-09-24,1,0,0
+CUS-00019,William Taylor,william.taylor19@example.com,+1-619-555-0130,1049 Pine Dr,San Diego,CA,92101,Enterprise,Active,2024-10-27,1,0,0
+CUS-00020,Robert Williams,robert.williams20@example.com,+1-206-555-0116,7887 Cedar Ln,Seattle,WA,98101,Small Business,Active,2025-09-01,1,0,0
+CUS-00021,Thomas Patel,thomas.patel21@example.com,+1-212-555-0191,5207 Sunset Blvd,New York,NY,10001,Residential,Active,2024-07-12,1,0,0
+CUS-00022,Aisha Lopez,aisha.lopez22@example.com,+1-716-555-0102,9738 Pine Dr,Buffalo,NY,14202,Residential,Active,2024-10-05,1,0,0
+CUS-00023,Linda Smith,linda.smith23@example.com,+1-619-555-0109,8523 Pine Dr,San Diego,CA,92101,Residential,Inactive,2025-08-18,1,0,0
+CUS-00024,Kevin Taylor,kevin.taylor24@example.com,+1-214-555-0131,7849 Sunset Blvd,Dallas,TX,75201,Residential,Active,2025-11-17,1,0,0
+CUS-00025,Patricia Brown,patricia.brown25@example.com,+1-312-555-0186,1712 Maple Ave,Chicago,IL,60601,Residential,Inactive,2025-04-13,1,0,0
+CUS-00026,Brian Hernandez,brian.hernandez26@example.com,+1-404-555-0154,3106 Elm St,Atlanta,GA,30303,Residential,Active,2025-02-11,1,0,0
+CUS-00027,Linda Williams,linda.williams27@example.com,+1-212-555-0111,3972 Cedar Ln,New York,NY,10001,Small Business,Active,2025-04-09,1,0,0
+CUS-00028,Sarah Taylor,sarah.taylor28@example.com,+1-214-555-0133,7554 Elm St,Dallas,TX,75201,Residential,Active,2025-03-23,0,1,0
+CUS-00029,Mei Allen,mei.allen29@example.com,+1-704-555-0127,1058 Maple Ave,Charlotte,NC,28202,Residential,Active,2024-04-25,1,0,0
+CUS-00030,William Johnson,william.johnson30@example.com,+1-213-555-0165,1412 Cedar Ln,Los Angeles,CA,90012,Residential,Active,2026-03-21,1,0,0
+CUS-00031,Nancy Williams,nancy.williams31@example.com,+1-312-555-0174,9840 Maple Ave,Chicago,IL,60601,Residential,Inactive,2024-09-03,0,1,0
+CUS-00032,Robert Anderson,robert.anderson32@example.com,+1-217-555-0130,4451 Sunset Blvd,Springfield,IL,62701,Residential,Active,2026-01-16,1,0,0
+CUS-00033,Kevin Chen,kevin.chen33@example.com,+1-214-555-0179,9324 Oak St,Dallas,TX,75201,Residential,Active,2026-03-16,1,0,0
+CUS-00034,Karen Miller,karen.miller34@example.com,+1-305-555-0147,4769 Cedar Ln,Miami,FL,33131,Residential,Active,2025-03-08,1,0,0
+CUS-00035,Olivia Jackson,olivia.jackson35@example.com,+1-206-555-0185,9186 Elm St,Seattle,WA,98101,Residential,Active,2024-07-20,1,0,0
+CUS-00036,Patricia Jones,patricia.jones36@example.com,+1-214-555-0177,3550 Lakeview Rd,Dallas,TX,75201,Small Business,Active,2025-11-03,1,0,0
+CUS-00037,Ravi Rodriguez,ravi.rodriguez37@example.com,+1-813-555-0154,4633 Maple Ave,Tampa,FL,33602,Residential,Active,2026-05-27,1,0,0
+CUS-00038,William Scott,william.scott38@example.com,+1-408-555-0154,9289 Maple Ave,San Jose,CA,95113,Enterprise,Active,2026-02-05,1,0,0
+CUS-00039,Robert Young,robert.young39@example.com,+1-303-555-0155,2188 Maple Ave,Denver,CO,80202,Residential,Active,2025-07-19,1,0,0
+CUS-00040,Susan Rivera,susan.rivera40@example.com,+1-704-555-0145,9273 Sunset Blvd,Charlotte,NC,28202,Residential,Active,2024-09-02,1,0,0
+CUS-00041,Brian Jones,brian.jones41@example.com,+1-303-555-0152,506 Cedar Ln,Denver,CO,80202,Residential,Active,2024-05-06,1,0,0
+CUS-00042,Luis Hernandez,luis.hernandez42@example.com,+1-404-555-0134,2708 Oak St,Atlanta,GA,30303,Residential,Active,2025-05-04,1,0,0
+CUS-00043,Ravi Johnson,ravi.johnson43@example.com,+1-602-555-0129,3752 Maple Ave,Phoenix,AZ,85004,Residential,Active,2024-07-24,1,0,0
+CUS-00044,Michael Wilson,michael.wilson44@example.com,+1-713-555-0165,6648 Lakeview Rd,Houston,TX,77002,Small Business,Active,2026-05-02,1,0,0
+CUS-00045,Patricia Rodriguez,patricia.rodriguez45@example.com,+1-619-555-0144,5239 Sunset Blvd,San Diego,CA,92101,Enterprise,Active,2024-09-17,1,0,0
+CUS-00046,Thomas Brown,thomas.brown46@example.com,+1-212-555-0166,8921 Pine Dr,New York,NY,10001,Residential,Active,2025-05-23,1,0,0
+CUS-00047,Jessica Williams,jessica.williams47@example.com,+1-617-555-0192,5020 Elm St,Boston,MA,02108,Enterprise,Active,2024-07-17,1,0,0
+CUS-00048,Jessica Hernandez,jessica.hernandez48@example.com,+1-716-555-0186,2951 Elm St,Buffalo,NY,14202,Residential,Active,2025-04-10,1,0,0
+CUS-00049,Karen Brooks,karen.brooks49@example.com,+1-408-555-0141,7718 Park Pl,San Jose,CA,95113,Residential,Active,2025-03-04,1,0,0
+CUS-00050,Kevin Miller,kevin.miller50@example.com,+1-813-555-0110,4749 Lakeview Rd,Tampa,FL,33602,Small Business,Active,2026-02-24,1,0,0
+CUS-00051,Olivia Scott,olivia.scott51@example.com,+1-512-555-0131,7884 Oak St,Austin,TX,78701,Residential,Active,2025-02-18,1,0,0
+CUS-00052,Jessica Chen,jessica.chen52@example.com,+1-305-555-0183,190 Oak St,Miami,FL,33131,Small Business,Active,2024-03-24,1,0,0
+CUS-00053,Jessica Davis,jessica.davis53@example.com,+1-213-555-0115,7578 Cedar Ln,Los Angeles,CA,90012,Enterprise,Active,2025-02-09,1,0,0
+CUS-00054,Kevin Moore,kevin.moore54@example.com,+1-704-555-0170,7405 Cedar Ln,Charlotte,NC,28202,Residential,Inactive,2024-04-29,1,0,0
+CUS-00055,Ravi Taylor,ravi.taylor55@example.com,+1-716-555-0180,4019 Elm St,Buffalo,NY,14202,Small Business,Active,2025-03-06,1,0,0
+CUS-00056,Barbara Davis,barbara.davis56@example.com,+1-512-555-0149,2603 Pine Dr,Austin,TX,78701,Residential,Active,2026-03-26,1,0,0
+CUS-00057,Jessica Anderson,jessica.anderson57@example.com,+1-214-555-0174,420 Sunset Blvd,Dallas,TX,75201,Residential,Active,2025-01-27,0,1,0
+CUS-00058,James Lopez,james.lopez58@example.com,+1-713-555-0195,9047 Pine Dr,Houston,TX,77002,Residential,Active,2025-01-16,1,0,0
+CUS-00059,Linda Rodriguez,linda.rodriguez59@example.com,+1-716-555-0192,2804 Park Pl,Buffalo,NY,14202,Residential,Active,2026-01-20,1,0,0
+CUS-00060,Nancy Jackson,nancy.jackson60@example.com,+1-408-555-0117,7664 Cedar Ln,San Jose,CA,95113,Residential,Active,2026-04-09,1,0,0
+CUS-00061,David Wilson,david.wilson61@example.com,+1-214-555-0196,7006 Elm St,Dallas,TX,75201,Residential,Inactive,2026-03-08,1,0,0
+CUS-00062,Sarah Smith,sarah.smith62@example.com,+1-206-555-0199,759 Maple Ave,Seattle,WA,98101,Residential,Active,2025-09-19,1,0,0
+CUS-00063,Michael Brooks,michael.brooks63@example.com,+1-408-555-0127,7719 Elm St,San Jose,CA,95113,Residential,Active,2024-04-05,1,0,0
+CUS-00064,Susan Garcia,susan.garcia64@example.com,+1-312-555-0139,1871 Maple Ave,Chicago,IL,60601,Enterprise,Active,2025-07-15,1,0,0
+CUS-00065,Carlos Walker,carlos.walker65@example.com,+1-303-555-0113,5041 Oak St,Denver,CO,80202,Residential,Active,2024-10-28,1,0,0
+CUS-00066,Andre Johnson,andre.johnson66@example.com,+1-716-555-0101,6982 Park Pl,Buffalo,NY,14202,Residential,Active,2026-02-11,1,0,0
+CUS-00067,Jessica Lopez,jessica.lopez67@example.com,+1-217-555-0178,8917 Park Pl,Springfield,IL,62701,Small Business,Active,2025-02-08,1,0,0
+CUS-00068,Jessica Brooks,jessica.brooks68@example.com,+1-206-555-0135,7485 Pine Dr,Seattle,WA,98101,Residential,Active,2024-04-22,1,0,0
+CUS-00069,Joseph Nguyen,joseph.nguyen69@example.com,+1-312-555-0162,3575 Lakeview Rd,Chicago,IL,60601,Residential,Inactive,2025-09-08,0,1,0
+CUS-00070,William Rodriguez,william.rodriguez70@example.com,+1-602-555-0110,4054 Sunset Blvd,Phoenix,AZ,85004,Small Business,Active,2025-01-15,1,0,0
+CUS-00071,Karen Scott,karen.scott71@example.com,+1-512-555-0111,4920 Pine Dr,Austin,TX,78701,Residential,Active,2025-04-11,1,0,0
+CUS-00072,Mei Davis,mei.davis72@example.com,+1-214-555-0195,9117 Lakeview Rd,Dallas,TX,75201,Residential,Active,2025-06-04,1,0,0
+CUS-00073,Mei Thomas,mei.thomas73@example.com,+1-512-555-0195,8879 Cedar Ln,Austin,TX,78701,Residential,Active,2025-11-15,1,0,0
+CUS-00074,Michael Allen,michael.allen74@example.com,+1-407-555-0112,3280 Elm St,Orlando,FL,32801,Small Business,Active,2025-10-10,1,0,0
+CUS-00075,Barbara Smith,barbara.smith75@example.com,+1-509-555-0189,2168 Park Pl,Spokane,WA,99201,Residential,Active,2026-02-14,0,1,0
+CUS-00076,Ravi Smith,ravi.smith76@example.com,+1-305-555-0132,7927 Oak St,Miami,FL,33131,Residential,Active,2026-03-25,1,0,0
+CUS-00077,Richard Taylor,richard.taylor77@example.com,+1-408-555-0138,1495 Pine Dr,San Jose,CA,95113,Residential,Active,2026-01-29,0,1,0
+CUS-00078,Jessica Patel,jessica.patel78@example.com,+1-217-555-0138,9742 Sunset Blvd,Springfield,IL,62701,Residential,Active,2025-07-22,1,0,0
+CUS-00079,Carlos Patel,carlos.patel79@example.com,+1-408-555-0184,1430 Cedar Ln,San Jose,CA,95113,Enterprise,Active,2025-09-27,0,1,0
+CUS-00080,Jennifer Jackson,jennifer.jackson80@example.com,+1-619-555-0104,3892 Elm St,San Diego,CA,92101,Residential,Active,2024-06-06,1,0,0
+CUS-00081,Barbara Young,barbara.young81@example.com,+1-602-555-0154,1980 Pine Dr,Phoenix,AZ,85004,Residential,Active,2024-08-05,1,0,0
+CUS-00082,John Rodriguez,john.rodriguez82@example.com,+1-404-555-0156,2137 Park Pl,Atlanta,GA,30303,Residential,Active,2024-06-24,1,0,0
+CUS-00083,Richard Rodriguez,richard.rodriguez83@example.com,+1-407-555-0194,5380 Elm St,Orlando,FL,32801,Residential,Active,2026-05-04,0,1,0
+CUS-00084,Robert Davis,robert.davis84@example.com,+1-617-555-0173,759 Cedar Ln,Boston,MA,02108,Small Business,Cancelled,2025-02-03,1,0,0
+CUS-00085,Thomas Chen,thomas.chen85@example.com,+1-716-555-0111,7800 Lakeview Rd,Buffalo,NY,14202,Residential,Active,2025-04-07,1,0,0
+CUS-00086,William Hernandez,william.hernandez86@example.com,+1-217-555-0184,6661 Maple Ave,Springfield,IL,62701,Small Business,Active,2025-02-19,1,0,0
+CUS-00087,Robert Hernandez,robert.hernandez87@example.com,+1-512-555-0184,8989 Park Pl,Austin,TX,78701,Residential,Inactive,2025-04-02,1,0,0
+CUS-00088,Mary Miller,mary.miller88@example.com,+1-305-555-0126,4475 Cedar Ln,Miami,FL,33131,Residential,Active,2025-08-09,1,0,0
+CUS-00089,Joseph Young,joseph.young89@example.com,+1-813-555-0139,9124 Maple Ave,Tampa,FL,33602,Residential,Active,2024-11-11,1,0,0
+CUS-00090,Linda Brooks,linda.brooks90@example.com,+1-303-555-0191,4881 Elm St,Denver,CO,80202,Residential,Active,2025-03-31,0,1,0
+CUS-00091,Olivia Taylor,olivia.taylor91@example.com,+1-704-555-0108,4626 Sunset Blvd,Charlotte,NC,28202,Residential,Active,2025-06-16,1,0,0
+CUS-00092,Luis Rivera,luis.rivera92@example.com,+1-813-555-0174,8122 Cedar Ln,Tampa,FL,33602,Small Business,Active,2025-02-27,1,0,0
+CUS-00093,Karen Taylor,karen.taylor93@example.com,+1-716-555-0124,4012 Sunset Blvd,Buffalo,NY,14202,Residential,Active,2025-10-03,1,0,0
+CUS-00094,Ravi Scott,ravi.scott94@example.com,+1-716-555-0149,2592 Park Pl,Buffalo,NY,14202,Residential,Inactive,2026-04-23,1,0,0
+CUS-00095,John Moore,john.moore95@example.com,+1-617-555-0167,7586 Maple Ave,Boston,MA,02108,Residential,Active,2024-05-21,0,1,0
+CUS-00096,John Anderson,john.anderson96@example.com,+1-602-555-0143,6612 Oak St,Phoenix,AZ,85004,Enterprise,Active,2025-06-28,0,1,0
+CUS-00097,Ravi Walker,ravi.walker97@example.com,+1-602-555-0169,688 Oak St,Phoenix,AZ,85004,Residential,Active,2025-10-02,1,0,0
+CUS-00098,Aisha Walker,aisha.walker98@example.com,+1-303-555-0197,1746 Park Pl,Denver,CO,80202,Enterprise,Active,2025-12-11,1,0,0
+CUS-00099,Mei Martinez,mei.martinez99@example.com,+1-303-555-0118,4100 Sunset Blvd,Denver,CO,80202,Residential,Active,2024-10-28,1,0,0
+CUS-00100,Kevin Rivera,kevin.rivera100@example.com,+1-713-555-0130,8253 Cedar Ln,Houston,TX,77002,Residential,Active,2025-10-05,1,0,0

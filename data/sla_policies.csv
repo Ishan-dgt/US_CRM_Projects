@@ -1,0 +1,5 @@
+priority,first_response_hours,resolution_hours
+Critical,1.0,8.0
+High,4.0,24.0
+Medium,8.0,72.0
+Low,24.0,120.0

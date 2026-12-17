@@ -1,0 +1,20 @@
+{% extends "base.html" %}{% import "_macros.html" as m %}{% block title %}Follow-ups{% endblock %}
+{% block body %}
+<h1>Follow-ups</h1>
+<div class="tabs">{% for key, label in [('today','Daily schedule'),('overdue','Overdue'),('pending','All pending'),('history','History')] %}<a class="{{ 'on' if view == key }}" href="{{ url_for('engagement.followups', view=key) }}">{{ label }}</a>{% endfor %}</div>
+<form class="toolbar"><input type="hidden" name="view" value="{{ view }}">
+  {% if view == 'today' %}<input type="date" name="date" value="{{ day }}">{% endif %}
+  <label><input type="checkbox" name="mine" value="1" {{ 'checked' if request.args.get('mine') }}> Mine only</label>
+  <button>Show</button><a class="btn alt" href="{{ url_for('engagement.new_followup') }}">Schedule follow-up</a></form>
+<div class="card scroll"><table><tr><th>Scheduled (CT)</th><th>Customer local</th><th>Customer</th><th>Contact</th><th>Purpose</th><th>Owner</th><th>Status</th><th>Outcome</th></tr>
+{% for r, local in items %}<tr><td>{{ r.scheduled_at|usdt }}</td><td>{{ local }} ({{ r.state }})</td>
+  <td><a href="{{ url_for('customers.detail', cid=r.customer_id) }}">{{ r.customer_name }}</a></td>
+  <td>{{ r.method }}<br><small class="muted">{{ r.phone }}</small></td><td>{{ r.purpose }}{% if r.ticket_id %}<br><a href="{{ url_for('tickets.detail', tid=r.ticket_id) }}">{{ r.ticket_id }}</a>{% endif %}</td>
+  <td>{{ r.who }}</td><td>{{ m.badge('Overdue' if r.status == 'Pending' and r.scheduled_at < now_ts else r.status) }}</td>
+  <td>{% if r.status == 'Pending' and (g.user.role != 'Associate' or r.associate_id == g.user.associate_id) %}
+    <form method="post" action="{{ url_for('engagement.close_followup', fid=r.followup_id) }}">{{ m.csrf() }}
+      <input name="customer_response" placeholder="Customer response" required>
+      <button name="action" value="Completed">Done</button> <button class="alt" name="action" value="Cancelled">Cancel</button></form>
+    {% else %}{{ r.customer_response or '' }}{% endif %}</td></tr>
+{% else %}<tr><td colspan="8">Nothing here.</td></tr>{% endfor %}</table></div>
+{% endblock %}

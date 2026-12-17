@@ -1,0 +1,8 @@
+{% macro badge(v) %}<span class="badge b-{{ v|replace(' ','') }}">{{ v }}</span>{% endmacro %}
+{% macro csrf() %}<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">{% endmacro %}
+{% macro options(values, selected, blank=None) %}{% if blank is not none %}<option value="">{{ blank }}</option>{% endif %}{% for v in values %}<option {{ 'selected' if v == selected }}>{{ v }}</option>{% endfor %}{% endmacro %}
+{% macro pager(endpoint, f, page, pages) %}
+<p class="muted">Page {{ page }} of {{ pages }}
+  {% if page > 1 %} · <a href="{{ url_for(endpoint, page=page-1, **f) }}">Previous</a>{% endif %}
+  {% if page < pages %} · <a href="{{ url_for(endpoint, page=page+1, **f) }}">Next</a>{% endif %}</p>
+{% endmacro %}

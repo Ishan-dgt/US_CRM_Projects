@@ -1,0 +1,51 @@
+complaint_id,ticket_id,received_channel,desired_outcome,root_cause
+1,TKT-2026-000001,Live Chat,Stable service,Firmware out of date
+2,TKT-2026-000007,Phone,Stable service,Firmware out of date
+3,TKT-2026-000012,Phone,Reverse the duplicate charge,Payment retried after gateway timeout
+4,TKT-2026-000014,Phone,Delivery date or replacement,Carrier delay at regional hub
+5,TKT-2026-000016,Live Chat,Delivery date or replacement,Carrier delay at regional hub
+6,TKT-2026-000024,Phone,Reverse the duplicate charge,Payment retried after gateway timeout
+7,TKT-2026-000025,Phone,Written cancellation confirmation,Price no longer fits the customer's budget
+8,TKT-2026-000027,Live Chat,Stable service,Firmware out of date
+9,TKT-2026-000028,Phone,Corrected invoice and credit,Promotional discount not carried to renewal
+10,TKT-2026-000029,Live Chat,Delivery date or replacement,Carrier delay at regional hub
+11,TKT-2026-000030,Live Chat,Delivery date or replacement,Carrier delay at regional hub
+12,TKT-2026-000033,Phone,Regain access,Outdated email address on file
+13,TKT-2026-000036,Phone,Written cancellation confirmation,Price no longer fits the customer's budget
+14,TKT-2026-000037,Phone,Reverse the duplicate charge,Payment retried after gateway timeout
+15,TKT-2026-000039,Live Chat,Regain access,Outdated email address on file
+16,TKT-2026-000040,Phone,Delivery date or replacement,Carrier delay at regional hub
+17,TKT-2026-000044,Phone,Refund to original card,Refund not triggered at cancellation
+18,TKT-2026-000047,Phone,Delivery date or replacement,Carrier delay at regional hub
+19,TKT-2026-000050,Phone,One owner for the case,Call notes missing at hand-off
+20,TKT-2026-000051,Live Chat,Delivery date or replacement,Carrier delay at regional hub
+21,TKT-2026-000052,Live Chat,Corrected invoice and credit,Promotional discount not carried to renewal
+22,TKT-2026-000053,Phone,Delivery date or replacement,Carrier delay at regional hub
+23,TKT-2026-000054,Phone,Delivery date or replacement,Carrier delay at regional hub
+24,TKT-2026-000055,Email,Refund to original card,Refund not triggered at cancellation
+25,TKT-2026-000056,Phone,Written cancellation confirmation,Price no longer fits the customer's budget
+26,TKT-2026-000058,Phone,Reverse the duplicate charge,Payment retried after gateway timeout
+27,TKT-2026-000059,Email,Reverse the duplicate charge,Payment retried after gateway timeout
+28,TKT-2026-000060,Live Chat,Reverse the duplicate charge,Payment retried after gateway timeout
+29,TKT-2026-000061,Email,Written cancellation confirmation,Price no longer fits the customer's budget
+30,TKT-2026-000063,Phone,Delivery date or replacement,Carrier delay at regional hub
+31,TKT-2026-000064,Phone,Delivery date or replacement,Carrier delay at regional hub
+32,TKT-2026-000065,Phone,Corrected invoice and credit,Promotional discount not carried to renewal
+33,TKT-2026-000067,Phone,Corrected invoice and credit,Promotional discount not carried to renewal
+34,TKT-2026-000068,Email,Refund to original card,Refund not triggered at cancellation
+35,TKT-2026-000070,Phone,Stable service,Firmware out of date
+36,TKT-2026-000072,Phone,Corrected invoice and credit,Promotional discount not carried to renewal
+37,TKT-2026-000075,Phone,Stable service,Firmware out of date
+38,TKT-2026-000076,Phone,Corrected invoice and $40.00 credit,Promotional discount not carried to renewal
+39,TKT-2026-000078,Phone,Regain access,Outdated email address on file
+40,TKT-2026-000079,Email,Refund to original card,Refund not triggered at cancellation
+41,TKT-2026-000080,Phone,Regain access,Outdated email address on file
+42,TKT-2026-000081,Live Chat,Delivery date or new shipment,Carrier delay at regional hub
+43,TKT-2026-000082,Phone,Regain access today,Outdated email address on file
+44,TKT-2026-000084,Live Chat,Refund to original card,
+45,TKT-2026-000089,Live Chat,"Written confirmation, no further charges",Price no longer fits budget
+46,TKT-2026-000091,Phone,One named owner and a clear plan,Call notes missing at hand-off
+47,TKT-2026-000095,Phone,Restore service and a written incident summary,Failed firmware push to the gateway
+48,TKT-2026-000096,Live Chat,Reverse the duplicate charge,Payment retried after gateway timeout
+49,TKT-2026-000097,Phone,Written cancellation confirmation,
+50,TKT-2026-000098,Email,Confirmed date,Upgrade queued for provisioning

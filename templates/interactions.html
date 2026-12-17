@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% import "_macros.html" as m %}{% block title %}Interactions{% endblock %}
+{% block body %}
+<h1>Customer interactions</h1>
+<form class="toolbar"><input name="q" value="{{ f.q }}" placeholder="Name, ID or text">
+  <select name="channel">{{ m.options(CHANNELS, f.channel, 'All channels') }}</select>
+  <select name="inquiry_type">{{ m.options(INQUIRY_TYPES, f.inquiry_type, 'All types') }}</select>
+  <button>Filter</button><a class="btn alt" href="{{ url_for('engagement.new_interaction') }}">Log interaction</a></form>
+<div class="card scroll"><table><tr><th>Date / time (CT)</th><th>Customer</th><th>Channel</th><th>Type</th><th>Summary</th><th>Next action</th><th>Associate</th></tr>
+{% for r in rows %}<tr><td>{{ r.occurred_at|usdt }}</td><td><a href="{{ url_for('customers.detail', cid=r.customer_id) }}">{{ r.customer_name }}</a></td>
+  <td>{{ r.direction }} {{ r.channel }}</td><td>{{ r.inquiry_type }}</td><td>{{ r.summary }}</td><td>{{ r.next_action or '' }}</td><td>{{ r.who }}</td></tr>{% endfor %}</table>
+<p class="muted">Latest 100 shown.</p></div>
+{% endblock %}

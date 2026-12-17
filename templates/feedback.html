@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% import "_macros.html" as m %}{% block title %}Feedback{% endblock %}
+{% block body %}
+<h1>Customer feedback <span class="muted">({{ rows|length }})</span></h1>
+<div class="tabs"><a class="{{ '' if negative else 'on' }}" href="{{ url_for('engagement.feedback') }}">All</a><a class="{{ 'on' if negative }}" href="{{ url_for('engagement.feedback', negative=1) }}">Negative (1-2)</a></div>
+<div class="card scroll"><table><tr><th>Date</th><th>Customer</th><th>Rating</th><th>NPS</th><th>Category</th><th>Comments</th><th>Source</th></tr>
+{% for r in rows %}<tr><td>{{ r.submitted_at|usdt }}</td><td><a href="{{ url_for('customers.detail', cid=r.customer_id) }}">{{ r.customer_name }}</a></td>
+<td>{{ r.rating }}/5</td><td>{{ r.nps }}</td><td>{{ r.category }}</td><td>{{ r.comments or '' }}</td>
+<td>{% if r.ticket_id %}<a href="{{ url_for('tickets.detail', tid=r.ticket_id) }}">{{ r.ticket_id }}</a>{% else %}Post-contact survey{% endif %}</td></tr>{% endfor %}</table></div>
+{% endblock %}
